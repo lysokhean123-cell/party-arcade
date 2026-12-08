@@ -1,4 +1,5 @@
-// Trivia question bank. Each question: [English, Khmer, [answers]]. The FIRST answer is correct
+// Trivia question bank. Each question: [English, Khmer, [answers], hard?]. Hard questions (HARD below) score double.
+// Each question: [English, Khmer, [answers]]. The FIRST answer is correct
 // (choices are shuffled in the game). An answer is [English, Khmer] or one string used for both.
 const CATS = [
 {id:"general", en:"General Knowledge", km:"ចំណេះដឹងទូទៅ", qs:[
@@ -222,3 +223,129 @@ const CATS = [
 ["Which of these countries does NOT border Cambodia?","តើប្រទេសណាខាងក្រោមនេះ មិនមានព្រំដែនជាប់កម្ពុជា?",[["Myanmar","មីយ៉ាន់ម៉ា"],["Thailand","ថៃ"],["Laos","ឡាវ"],["Vietnam","វៀតណាម"]]]
 ]}
 ];
+
+// Hard questions: 10 per category, marked with a 4th element (1) when merged into CATS.
+const HARD = {
+general:[
+["Which letter does not appear in any U.S. state name?","តើអក្សរណាមិនមាននៅក្នុងឈ្មោះរដ្ឋណាមួយរបស់សហរដ្ឋអាមេរិក?",["Q","Z","J","X"]],
+["How many squares are on a chessboard?","តើក្តារអុកមានប្រអប់ប៉ុន្មាន?",["64","81","48","100"]],
+["What is 50 in Roman numerals?","តើលេខ ៥០ ជាលេខរ៉ូម៉ាំងសរសេរយ៉ាងដូចម្តេច?",["L","C","D","V"]],
+["What is the smallest country in the world?","តើប្រទេសណាតូចជាងគេលើពិភពលោក?",[["Vatican City","បុរីវ៉ាទីកង់"],["Monaco","ម៉ូណាកូ"],["San Marino","សាន់ម៉ារីណូ"],["Liechtenstein","លិចតិនស្តាញ"]]],
+["How many sides does a dodecagon have?","តើពហុកោណ dodecagon មានជ្រុងប៉ុន្មាន?",["12","10","11","20"]],
+["Which blood type is the universal donor?","តើក្រុមឈាមណាអាចផ្តល់ឲ្យគ្រប់គ្នា?",["O−","AB+","A−","B+"]],
+["What is 15% of 200?","តើ ១៥% នៃ ២០០ ស្មើនឹងប៉ុន្មាន?",["30","15","20","35"]],
+["How many time zones does Russia have?","តើប្រទេសរុស្ស៊ីមានតំបន់ម៉ោងប៉ុន្មាន?",["11","7","9","13"]],
+["What does \"www\" stand for in a web address?","តើ \"www\" ក្នុងអាសយដ្ឋានគេហទំព័រ មកពីពាក្យអ្វី?",["World Wide Web","World Web Window","Wide Web World","Web World Wide"]],
+["In which city is the Golden Gate Bridge?","តើស្ពាន Golden Gate ស្ថិតនៅទីក្រុងណា?",[["San Francisco","សាន់ហ្វ្រាន់ស៊ីស្កូ"],["Los Angeles","ឡូសអាន់ជឺឡេស"],["New York","ញូវយ៉ក"],["Seattle","ស៊ីអាថល"]]]
+],
+countries:[
+["What is the capital of Myanmar?","តើរាជធានីរបស់ប្រទេសមីយ៉ាន់ម៉ាគឺជាអ្វី?",[["Naypyidaw","ណេពីដោ"],["Yangon","យ៉ាំងហ្គោន"],["Mandalay","ម៉ាន់ដាឡេ"],["Bagan","បាហ្គាន"]]],
+["What is the capital of Brazil?","តើរាជធានីរបស់ប្រទេសប្រេស៊ីលគឺជាអ្វី?",[["Brasília","ប្រាស៊ីលីយ៉ា"],["Rio de Janeiro","រីយ៉ូដឺហ្សាណេរ៉ូ"],["São Paulo","សៅប៉ូឡូ"],["Salvador","សាល់វ៉ាឌ័រ"]]],
+["What is the capital of Turkey?","តើរាជធានីរបស់ប្រទេសតួកគីគឺជាអ្វី?",[["Ankara","អង់ការ៉ា"],["Istanbul","អ៊ីស្តង់ប៊ុល"],["Izmir","អ៊ីហ្សមៀ"],["Antalya","អង់តាលីយ៉ា"]]],
+["What is the capital of New Zealand?","តើរាជធានីរបស់ប្រទេសនូវែលសេឡង់គឺជាអ្វី?",[["Wellington","វែលលីងតោន"],["Auckland","អកឡែន"],["Christchurch","គ្រីសឆឺច"],["Queenstown","ឃ្វីនថោន"]]],
+["What is the capital of Switzerland?","តើរាជធានីរបស់ប្រទេសស្វីសគឺជាអ្វី?",[["Bern","ប៊ែន"],["Zurich","ស៊ូរិច"],["Geneva","ហ្សឺណែវ"],["Basel","បាស៊ែល"]]],
+["Which country has the most lakes?","តើប្រទេសណាមានបឹងច្រើនជាងគេ?",[["Canada","កាណាដា"],["Finland","ហ្វាំងឡង់"],["Russia","រុស្ស៊ី"],["Brazil","ប្រេស៊ីល"]]],
+["Which is the smallest country in Southeast Asia by area?","តើប្រទេសណាតូចជាងគេនៅអាស៊ីអាគ្នេយ៍តាមផ្ទៃដី?",[["Singapore","សិង្ហបុរី"],["Brunei","ប្រ៊ុយណេ"],["Timor-Leste","ទីម័រខាងកើត"],["Laos","ឡាវ"]]],
+["Which Southeast Asian country has no coastline?","តើប្រទេសណានៅអាស៊ីអាគ្នេយ៍ដែលគ្មានឆ្នេរសមុទ្រ?",[["Laos","ឡាវ"],["Vietnam","វៀតណាម"],["Thailand","ថៃ"],["Myanmar","មីយ៉ាន់ម៉ា"]]],
+["Which country has a cedar tree on its flag?","តើប្រទេសណាមានរូបដើមឈើ cedar លើទង់ជាតិ?",[["Lebanon","លីបង់"],["Canada","កាណាដា"],["Cyprus","ស៊ីប"],["Israel","អ៊ីស្រាអែល"]]],
+["What is the currency of South Africa?","តើរូបិយប័ណ្ណរបស់អាហ្វ្រិកខាងត្បូងគឺជាអ្វី?",[["Rand","រ៉ង់"],["Naira","ណៃរ៉ា"],["Shilling","ស៊ីលីង"],["Peso","ប៉េសូ"]]]
+],
+science:[
+["What is the chemical symbol for sodium?","តើនិមិត្តសញ្ញាគីមីរបស់សូដ្យូមគឺអ្វី?",["Na","So","Sd","S"]],
+["What is the most common element in the universe?","តើធាតុអ្វីមានច្រើនជាងគេក្នុងសកលលោក?",[["Hydrogen","អ៊ីដ្រូសែន"],["Oxygen","អុកស៊ីសែន"],["Helium","អេលីយ៉ូម"],["Carbon","កាបូន"]]],
+["What is the longest bone in the human body?","តើឆ្អឹងណាវែងជាងគេក្នុងរាងកាយមនុស្ស?",[["Femur (thigh bone)","ឆ្អឹងភ្លៅ"],["Spine","ឆ្អឹងខ្នង"],["Arm bone","ឆ្អឹងដៃ"],["Rib","ឆ្អឹងជំនីរ"]]],
+["What is the pH of pure water?","តើ pH របស់ទឹកសុទ្ធស្មើនឹងប៉ុន្មាន?",["7","0","5","14"]],
+["Which planet spins on its side?","តើភពណាវិលទៅចំហៀង?",[["Uranus","ភពយូរ៉ានុស"],["Neptune","ភពណិបទូន"],["Saturn","ភពសៅរ៍"],["Venus","ភពសុក្រ"]]],
+["Which part of the cell is called its \"powerhouse\"?","តើផ្នែកណានៃកោសិកាដែលគេហៅថា \"រោងចក្រថាមពល\"?",[["Mitochondria","មីតូកុងឌ្រី"],["Nucleus","ស្នូល"],["Ribosome","រីបូសូម"],["Cell wall","ជញ្ជាំងកោសិកា"]]],
+["What is the unit of electrical resistance?","តើឯកតារង្វាស់រេស៊ីស្តង់អគ្គិសនីគឺអ្វី?",[["Ohm","អូម"],["Volt","វ៉ុល"],["Watt","វ៉ាត់"],["Ampere","អំពែរ"]]],
+["About how long does sunlight take to reach Earth?","តើពន្លឺព្រះអាទិត្យប្រើពេលប្រហែលប៉ុន្មានដើម្បីមកដល់ផែនដី?",[["About 8 minutes","ប្រហែល ៨ នាទី"],["About 8 seconds","ប្រហែល ៨ វិនាទី"],["About 1 hour","ប្រហែល ១ ម៉ោង"],["About 1 day","ប្រហែល ១ ថ្ងៃ"]]],
+["Absolute zero is about…","សូន្យដាច់ខាតគឺប្រហែល…",["−273°C","−100°C","−459°C","0°C"]],
+["Which vitamin does your skin make from sunlight?","តើស្បែករបស់អ្នកផលិតវីតាមីនអ្វីពីពន្លឺព្រះអាទិត្យ?",[["Vitamin D","វីតាមីន D"],["Vitamin C","វីតាមីន C"],["Vitamin A","វីតាមីន A"],["Vitamin B12","វីតាមីន B12"]]]
+],
+movies:[
+["What was Disney's first full-length animated film (1937)?","តើភាពយន្តគំនូរជីវចលពេញប្រវែងដំបូងរបស់ឌីសនី (១៩៣៧) គឺរឿងអ្វី?",["Snow White and the Seven Dwarfs","Cinderella","Pinocchio","Bambi"]],
+["Which was the first non-English film to win the Oscar for Best Picture?","តើភាពយន្តមិនមែនភាសាអង់គ្លេសដំបូងគេដែលឈ្នះពាន Oscar ភាពយន្តល្អបំផុតគឺរឿងអ្វី?",["Parasite","Roma","Crouching Tiger, Hidden Dragon","Life Is Beautiful"]],
+["Who directed Spirited Away?","តើនរណាជាអ្នកដឹកនាំរឿង Spirited Away?",["Hayao Miyazaki","Makoto Shinkai","Isao Takahata","Akira Kurosawa"]],
+["In The Matrix, which pill does Neo take?","ក្នុងរឿង The Matrix តើ Neo លេបថ្នាំពណ៌អ្វី?",[["Red","ក្រហម"],["Blue","ខៀវ"],["Green","បៃតង"],["White","ស"]]],
+["Who played Jack in Titanic (1997)?","តើនរណាសម្តែងជា Jack ក្នុងរឿង Titanic (១៩៩៧)?",["Leonardo DiCaprio","Brad Pitt","Tom Cruise","Johnny Depp"]],
+["In The Lord of the Rings, which hobbit carries the Ring to Mordor?","ក្នុងរឿង The Lord of the Rings តើ hobbit ណាយកចិញ្ចៀនទៅ Mordor?",["Frodo","Bilbo","Sam","Pippin"]],
+["In Star Wars, who is Luke Skywalker's father?","ក្នុងរឿង Star Wars តើនរណាជាឪពុករបស់ Luke Skywalker?",["Darth Vader","Obi-Wan Kenobi","Yoda","Han Solo"]],
+["In which year was the first Toy Story released?","តើរឿង Toy Story ភាគទី១ ចេញនៅឆ្នាំណា?",["1995","1990","1999","2001"]],
+["Which classic film has the line \"Here's looking at you, kid\"?","តើភាពយន្តបុរាណណាមានឃ្លា \"Here's looking at you, kid\"?",["Casablanca","Gone with the Wind","Citizen Kane","The Godfather"]],
+["Who directed First They Killed My Father (2017), set in Cambodia?","តើនរណាជាអ្នកដឹកនាំរឿង First They Killed My Father (២០១៧) ដែលថតនៅកម្ពុជា?",["Angelina Jolie","Rithy Panh","Steven Spielberg","Ang Lee"]]
+],
+music:[
+["How many symphonies did Beethoven complete?","តើ Beethoven បាននិពន្ធបទស៊ីមហ្វូនីបានប៉ុន្មានបទ?",["9","5","12","7"]],
+["What kind of instrument is the Khmer tro?","តើទ្រខ្មែរជាឧបករណ៍តន្ត្រីប្រភេទអ្វី?",[["A bowed string instrument","ឧបករណ៍ខ្សែអូស"],["A drum","ស្គរ"],["A flute","ខ្លុយ"],["A gong","គង"]]],
+["The Khmer roneat ek is a kind of…","រនាតឯកខ្មែរជាប្រភេទ…",[["Xylophone","ឧបករណ៍គោះបន្ទះ"],["Fiddle","ទ្រ"],["Flute","ខ្លុយ"],["Drum","ស្គរ"]]],
+["Who composed the opera The Magic Flute?","តើនរណានិពន្ធល្ខោនអូប៉េរ៉ា The Magic Flute?",["Mozart","Beethoven","Verdi","Bach"]],
+["How many lines are in a music staff?","តើបន្ទាត់ក្នុងខ្សែតន្ត្រី (staff) មានប៉ុន្មាន?",["5","4","6","7"]],
+["In music, what does the Italian word \"forte\" mean?","ក្នុងតន្ត្រី ពាក្យអ៊ីតាលី \"forte\" មានន័យថាអ្វី?",[["Loud","ខ្លាំង"],["Soft","ស្រាល"],["Fast","លឿន"],["Slow","យឺត"]]],
+["The tango dance and music began in which country?","តើរបាំ និងតន្ត្រីតង់ហ្គោចាប់ផ្តើមនៅប្រទេសណា?",[["Argentina","អាហ្សង់ទីន"],["Spain","អេស្ប៉ាញ"],["Brazil","ប្រេស៊ីល"],["Cuba","គុយបា"]]],
+["Which Beatles member was killed in 1980?","តើសមាជិក The Beatles ណាត្រូវបានគេសម្លាប់នៅឆ្នាំ១៩៨០?",["John Lennon","Paul McCartney","George Harrison","Ringo Starr"]],
+["Who is known as the \"Queen of Pop\"?","តើនរណាដែលគេហៅថា \"មហាក្សត្រីប៉ុប\"?",["Madonna","Whitney Houston","Celine Dion","Mariah Carey"]],
+["In which province was Sinn Sisamouth born?","តើលោក ស៊ិន ស៊ីសាមុត កើតនៅខេត្តណា?",[["Stung Treng","ស្ទឹងត្រែង"],["Battambang","បាត់ដំបង"],["Kampot","កំពត"],["Siem Reap","សៀមរាប"]]]
+],
+sports:[
+["Which country hosted the first FIFA World Cup in 1930?","តើប្រទេសណាធ្វើជាម្ចាស់ផ្ទះ FIFA World Cup លើកដំបូងនៅឆ្នាំ១៩៣០?",[["Uruguay","អ៊ុយរូហ្គាយ"],["Brazil","ប្រេស៊ីល"],["Italy","អ៊ីតាលី"],["England","អង់គ្លេស"]]],
+["Taekwondo comes from which country?","តើក្បាច់គុនតេក្វាន់ដូមកពីប្រទេសណា?",[["Korea","កូរ៉េ"],["Japan","ជប៉ុន"],["China","ចិន"],["Thailand","ថៃ"]]],
+["How long is an Olympic swimming pool?","តើអាងហែលទឹកអូឡាំពិកមានប្រវែងប៉ុន្មាន?",[["50 metres","៥០ ម៉ែត្រ"],["25 metres","២៥ ម៉ែត្រ"],["100 metres","១០០ ម៉ែត្រ"],["75 metres","៧៥ ម៉ែត្រ"]]],
+["The Ryder Cup is played in which sport?","តើពាន Ryder Cup ប្រកួតក្នុងកីឡាអ្វី?",[["Golf","វាយកូនហ្គោល"],["Tennis","វាយកូនបាល់"],["Sailing","ទូកក្តោង"],["Cricket","គ្រីឃីត"]]],
+["What is the highest possible break in snooker?","តើពិន្ទុខ្ពស់បំផុតក្នុងមួយវេននៃកីឡាស្នូកឃឺគឺប៉ុន្មាន?",["147","155","100","180"]],
+["How many players are on a rugby union team on the field?","តើក្រុមរ៉ាកប៊ី (rugby union) មានកីឡាករលើទីលានប៉ុន្មាននាក់?",["15","11","13","12"]],
+["Which city hosted the 2008 Summer Olympics?","តើទីក្រុងណាធ្វើជាម្ចាស់ផ្ទះអូឡាំពិករដូវក្តៅឆ្នាំ២០០៨?",[["Beijing","ប៉េកាំង"],["Tokyo","តូក្យូ"],["London","ឡុងដ៍"],["Athens","អាថែន"]]],
+["How long is one quarter in an NBA basketball game?","តើមួយភាគនៃការប្រកួតបាល់បោះ NBA មានរយៈពេលប៉ុន្មាន?",[["12 minutes","១២ នាទី"],["10 minutes","១០ នាទី"],["15 minutes","១៥ នាទី"],["20 minutes","២០ នាទី"]]],
+["In bowling, what are three strikes in a row called?","ក្នុងកីឡាប៊ូលីង ការវាយ strike ៣ដងជាប់គ្នាហៅថាអ្វី?",["Turkey","Eagle","Hat-trick","Triple"]],
+["Which country has won the most Summer Olympic gold medals?","តើប្រទេសណាឈ្នះមេដាយមាសអូឡាំពិករដូវក្តៅច្រើនជាងគេ?",[["United States","សហរដ្ឋអាមេរិក"],["China","ចិន"],["Russia","រុស្ស៊ី"],["Great Britain","ចក្រភពអង់គ្លេស"]]]
+],
+food:[
+["Beef rendang comes from which country?","តើម្ហូបរ៉ិនដាំងសាច់គោមកពីប្រទេសណា?",[["Indonesia","ឥណ្ឌូណេស៊ី"],["Thailand","ថៃ"],["Philippines","ហ្វីលីពីន"],["Vietnam","វៀតណាម"]]],
+["Wasabi is a close relative of…","វ៉ាសាប៊ីជាប់សាច់ញាតិជិតស្និទ្ធនឹង…",[["Horseradish","Horseradish"],["Ginger","ខ្ញី"],["Garlic","ខ្ទឹមស"],["Chilli","ម្ទេស"]]],
+["Japanese sake is made from which grain?","តើស្រាសាកេជប៉ុនធ្វើពីគ្រាប់ធញ្ញជាតិអ្វី?",[["Rice","អង្ករ"],["Wheat","ស្រូវសាលី"],["Barley","ស្រូវបាឡេ"],["Corn","ពោត"]]],
+["What is Khmer kroeung?","តើគ្រឿងខ្មែរជាអ្វី?",[["A herb and spice paste","គ្រឿងទេសបុកលាយ"],["A rice noodle","នំបញ្ចុក"],["A dessert","បង្អែម"],["A drink","ភេសជ្ជៈ"]]],
+["Pecorino cheese is made from which milk?","តើឈីស Pecorino ធ្វើពីទឹកដោះអ្វី?",[["Sheep's milk","ទឹកដោះចៀម"],["Cow's milk","ទឹកដោះគោ"],["Goat's milk","ទឹកដោះពពែ"],["Buffalo milk","ទឹកដោះក្របី"]]],
+["Which country grows the most coffee?","តើប្រទេសណាដាំកាហ្វេបានច្រើនជាងគេ?",[["Brazil","ប្រេស៊ីល"],["Vietnam","វៀតណាម"],["Colombia","កូឡុំប៊ី"],["Ethiopia","អេត្យូពី"]]],
+["Potatoes first came from which part of the world?","តើដំឡូងបារាំងមានដើមកំណើតពីតំបន់ណា?",[["South America (Andes)","អាមេរិកខាងត្បូង (ភ្នំអង់ដេស)"],["Ireland","អៀរឡង់"],["Russia","រុស្ស៊ី"],["India","ឥណ្ឌា"]]],
+["Japanese miso is mainly made from…","មីសូជប៉ុនធ្វើពី…ជាចម្បង",[["Soybeans","សណ្តែកសៀង"],["Fish","ត្រី"],["Seaweed","សារាយសមុទ្រ"],["Rice flour","ម្សៅអង្ករ"]]],
+["Kampot pepper has which protected label for its name?","តើម្រេចកំពតមានស្លាកការពារឈ្មោះអ្វី?",[["Geographical Indication (GI)","សញ្ញាសម្គាល់ភូមិសាស្ត្រ (GI)"],["Michelin star","ផ្កាយ Michelin"],["Fair Trade","Fair Trade"],["Halal","ហាឡាល់"]]],
+["Which spice comes from the bark of a tree?","តើគ្រឿងទេសណាដែលបានមកពីសំបកឈើ?",[["Cinnamon","សំបកឈើអែម"],["Nutmeg","ផ្លែចន្ទន៍ក្រអូប"],["Pepper","ម្រេច"],["Cloves","ក្លាំពូ"]]]
+],
+animals:[
+["Which animal has the longest pregnancy?","តើសត្វអ្វីមានផ្ទៃពោះយូរជាងគេ?",[["Elephant","ដំរី"],["Blue whale","ត្រីបាឡែនខៀវ"],["Giraffe","សត្វហ្សីរ៉ាហ្វ"],["Rhino","រមាស"]]],
+["Which is the fastest bird when diving?","តើបក្សីអ្វីលឿនជាងគេពេលហោះចុះ?",[["Peregrine falcon","ស្ទាំង Peregrine"],["Eagle","ឥន្ទ្រី"],["Swallow","ត្រចៀកកាំ"],["Hawk","ខ្លែង"]]],
+["Which mammal lays eggs?","តើថនិកសត្វអ្វីដែលពងកូន?",[["Platypus","ផ្លាទីពុស"],["Kangaroo","កង់ហ្គូរូ"],["Bat","ប្រចៀវ"],["Dolphin","ផ្សោត"]]],
+["What is a group of crows called?","តើហ្វូងក្អែកហៅថាអ្វីជាភាសាអង់គ្លេស?",[["A murder","A murder"],["A flock","A flock"],["A pride","A pride"],["A pack","A pack"]]],
+["Which animal has fingerprints very like a human's?","តើសត្វអ្វីមានស្នាមម្រាមដៃស្រដៀងមនុស្សខ្លាំង?",[["Koala","កូអាឡា"],["Dog","ឆ្កែ"],["Cat","ឆ្មា"],["Parrot","សេក"]]],
+["Cambodia's rare Irrawaddy dolphins live in which river?","តើផ្សោតទឹកសាបដ៏កម្របស់កម្ពុជារស់នៅក្នុងទន្លេណា?",[["Mekong","មេគង្គ"],["Tonle Sap","ទន្លេសាប"],["Bassac","បាសាក់"],["Sangker","សង្កែ"]]],
+["What is the largest species of wild cat?","តើប្រភេទសត្វឆ្មាព្រៃអ្វីធំជាងគេ?",[["Tiger","ខ្លា"],["Lion","តោ"],["Jaguar","សត្វចាហ្គា"],["Leopard","ខ្លារខិន"]]],
+["How many eyes does a honeybee have?","តើឃ្មុំមានភ្នែកប៉ុន្មាន?",["5","2","4","8"]],
+["The giant ibis is the national bird of which country?","តើត្រយ៉ងយក្សជាបក្សីជាតិរបស់ប្រទេសណា?",[["Cambodia","កម្ពុជា"],["Thailand","ថៃ"],["Laos","ឡាវ"],["Vietnam","វៀតណាម"]]],
+["Which continent has no native ants?","តើទ្វីបណាគ្មានស្រមោចដើមកំណើត?",[["Antarctica","អង់តាក់ទិក"],["Australia","អូស្ត្រាលី"],["Europe","អឺរ៉ុប"],["South America","អាមេរិកខាងត្បូង"]]]
+],
+history:[
+["Angkor Wat was first built to honour which Hindu god?","តើប្រាសាទអង្គរវត្តដំបូងឡើយកសាងឧទ្ទិសដល់ព្រះហិណ្ឌូអង្គណា?",[["Vishnu","ព្រះវិស្ណុ"],["Shiva","ព្រះសិវៈ"],["Brahma","ព្រះព្រហ្ម"],["Ganesha","ព្រះគណេស"]]],
+["Which king built the Bayon temple?","តើស្តេចអង្គណាបានកសាងប្រាសាទបាយ័ន?",[["Jayavarman VII","ព្រះបាទជ័យវរ្ម័នទី៧"],["Suryavarman II","ព្រះបាទសូរ្យវរ្ម័នទី២"],["Indravarman I","ព្រះបាទឥន្ទ្រវរ្ម័នទី១"],["Rajendravarman II","ព្រះបាទរាជេន្ទ្រវរ្ម័នទី២"]]],
+["Which early Khmer capital at Roluos came before Angkor?","តើរាជធានីខ្មែរដំបូងនៅរលួស មុនអង្គរ មានឈ្មោះអ្វី?",[["Hariharalaya","ហរិហរាល័យ"],["Oudong","ឧដុង្គ"],["Longvek","លង្វែក"],["Sambor Prei Kuk","សំបូរព្រៃគុក"]]],
+["In which year did Cambodia join ASEAN?","តើកម្ពុជាចូលជាសមាជិកអាស៊ានក្នុងឆ្នាំណា?",["1999","1995","1997","2002"]],
+["In which year did the French Revolution begin?","តើបដិវត្តន៍បារាំងចាប់ផ្តើមនៅឆ្នាំណា?",["1789","1776","1815","1848"]],
+["Who was the first person to travel into space?","តើនរណាជាមនុស្សដំបូងគេដែលហោះទៅលំហអាកាស?",[["Yuri Gagarin","យូរី ហ្កាហ្គារីន"],["Neil Armstrong","នីល អាមស្ត្រង"],["Alan Shepard","អាឡិន ស្ពែដ"],["John Glenn","ចន គ្លេន"]]],
+["Which ancient wonder stood in Alexandria, Egypt?","តើអច្ឆរិយៈបុរាណមួយណាដែលធ្លាប់ស្ថិតនៅអាឡិចសាន់ឌ្រី ប្រទេសអេហ្ស៊ីប?",[["The Lighthouse","ប៉មភ្លើងហ្វារ"],["The Hanging Gardens","សួនច្បារព្យួរ"],["The Colossus","រូបសំណាក Colossus"],["The Great Pyramid","ពីរ៉ាមីតធំ"]]],
+["In which year was the Magna Carta signed?","តើ Magna Carta ត្រូវបានចុះហត្ថលេខានៅឆ្នាំណា?",["1215","1066","1492","1688"]],
+["Which civilisation built Chichén Itzá?","តើអរិយធម៌ណាបានកសាង Chichén Itzá?",[["Maya","ម៉ាយ៉ា"],["Inca","អ៊ីនកា"],["Aztec","អាស្តិក"],["Olmec","អុលមិក"]]],
+["Who was Britain's prime minister for most of World War II?","តើនរណាជានាយករដ្ឋមន្ត្រីអង់គ្លេសស្ទើរពេញសង្គ្រាមលោកលើកទី២?",[["Winston Churchill","វីនស្តុន ឆឺឆីល"],["Neville Chamberlain","ណេវីល ឆេមប៊ឺលេន"],["Clement Attlee","ក្លេម៉ិន អាតលី"],["Margaret Thatcher","ម៉ាហ្គារ៉េត ថាឆឺ"]]]
+],
+cambodia:[
+["Which is Cambodia's newest province, created in 2013?","តើខេត្តថ្មីបំផុតរបស់កម្ពុជា ដែលបង្កើតនៅឆ្នាំ២០១៣ គឺខេត្តណា?",[["Tbong Khmum","ត្បូងឃ្មុំ"],["Pailin","ប៉ៃលិន"],["Kep","កែប"],["Oddar Meanchey","ឧត្តរមានជ័យ"]]],
+["Who has been King of Cambodia since 2004?","តើនរណាជាព្រះមហាក្សត្រកម្ពុជាតាំងពីឆ្នាំ២០០៤?",[["Norodom Sihamoni","ព្រះបាទនរោត្តម សីហមុនី"],["Norodom Sihanouk","ព្រះបាទនរោត្តម សីហនុ"],["Norodom Suramarit","ព្រះបាទនរោត្តម សុរាម្រិត"],["Sisowath Monivong","ព្រះបាទស៊ីសុវត្ថិ មុនីវង្ស"]]],
+["In which year did Preah Vihear temple become a UNESCO World Heritage Site?","តើប្រាសាទព្រះវិហារត្រូវបានចុះក្នុងបញ្ជីបេតិកភណ្ឌពិភពលោក UNESCO នៅឆ្នាំណា?",["2008","1992","2017","2001"]],
+["What is Cambodia's international phone code?","តើលេខកូដទូរស័ព្ទអន្តរជាតិរបស់កម្ពុជាគឺអ្វី?",["+855","+856","+84","+66"]],
+["When does the Tonle Sap river reverse its flow?","តើទន្លេសាបហូរបញ្ច្រាសទិសនៅពេលណា?",[["In the rainy season","រដូវវស្សា"],["In the dry season","រដូវប្រាំង"],["Only at Khmer New Year","តែពេលចូលឆ្នាំខ្មែរ"],["Every night","រៀងរាល់យប់"]]],
+["Who is called the \"Father of Cambodian Independence\"?","តើនរណាដែលគេហៅថា \"ព្រះបិតាឯករាជ្យជាតិ\"?",[["King Norodom Sihanouk","ព្រះបាទនរោត្តម សីហនុ"],["King Norodom Sihamoni","ព្រះបាទនរោត្តម សីហមុនី"],["King Ang Duong","ព្រះបាទអង្គឌួង"],["King Sisowath","ព្រះបាទស៊ីសុវត្ថិ"]]],
+["Which pink sandstone temple is called the \"Citadel of Women\"?","តើប្រាសាទថ្មភក់ពណ៌ផ្កាឈូកណាដែលគេហៅថា \"បន្ទាយស្ត្រី\"?",[["Banteay Srei","បន្ទាយស្រី"],["Ta Prohm","តាព្រហ្ម"],["Bayon","បាយ័ន"],["Beng Mealea","បឹងមាលា"]]],
+["In which year was Cambodia's current constitution adopted?","តើរដ្ឋធម្មនុញ្ញបច្ចុប្បន្នរបស់កម្ពុជាត្រូវបានអនុម័តនៅឆ្នាំណា?",["1993","1953","1979","1998"]],
+["Which temple sits on a cliff in the Dangrek Mountains?","តើប្រាសាទណាស្ថិតនៅលើច្រាំងថ្មនៃជួរភ្នំដងរែក?",[["Preah Vihear","ព្រះវិហារ"],["Phnom Bakheng","ភ្នំបាខែង"],["Banteay Chhmar","បន្ទាយឆ្មារ"],["Wat Phnom","វត្តភ្នំ"]]],
+["Bokor Mountain is in which province?","តើភ្នំបូកគោស្ថិតនៅខេត្តណា?",[["Kampot","កំពត"],["Koh Kong","កោះកុង"],["Kep","កែប"],["Pursat","ពោធិ៍សាត់"]]]
+]
+};
+
+for (const c of CATS) for (const q of HARD[c.id] || []) c.qs.push([q[0], q[1], q[2], 1]);

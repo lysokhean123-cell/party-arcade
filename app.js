@@ -11,8 +11,8 @@ const REVEAL = 8000;      // ms on the answer screen before the next question
 const MAX = 8;            // players per room
 
 const T = {
-  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"4 choices · pick your timer and number of questions · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", howMany:"Number of questions", sec:"s" },
-  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"ជម្រើស៤ · ជ្រើសរើសពេលវេលា និងចំនួនសំណួរ · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", howMany:"ចំនួនសំណួរ", sec:" វិនាទី" }
+  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"Easy and hard questions mixed · hard ones score double · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", hard:"Hard · 2× points", howMany:"Number of questions", sec:"s" },
+  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"សំណួរងាយ និងពិបាកលាយគ្នា · សំណួរពិបាកបានពិន្ទុ២ដង · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", hard:"ពិបាក · ពិន្ទុ ២ដង", howMany:"ចំនួនសំណួរ", sec:" វិនាទី" }
 };
 
 const ICON = {
@@ -179,7 +179,7 @@ function renderQuestion() {
   const elapsed = now() - (room.qStart || now());
   const late = !mine && elapsed > DURf();
   $view.innerHTML = `
-    <div class="qhead"><span>${esc(t("q"))} ${room.qi + 1}/${room.qs.length}</span><span class="pill">${esc(catOf(room.cat)[lang])}</span></div>
+    <div class="qhead"><span>${esc(t("q"))} ${room.qi + 1}/${room.qs.length}</span><span>${cq.q[3] ? `<span class="pill hard">${esc(t("hard"))}</span> ` : ""}<span class="pill">${esc(catOf(room.cat)[lang])}</span></span></div>
     <div class="timer" aria-hidden="true"><i id="bar"></i></div>
     <div class="question">${esc(lang === "km" ? cq.q[1] : cq.q[0])}</div>
     <div class="answers">${cq.order.map((orig, k) => `
@@ -199,7 +199,7 @@ function renderReveal() {
   const last = room.qi + 1 >= room.qs.length;
   const myGain = room.scores?.[uid]?.g || 0;
   $view.innerHTML = `
-    <div class="qhead"><span>${esc(t("q"))} ${room.qi + 1}/${room.qs.length}</span><span class="pill">${esc(catOf(room.cat)[lang])}</span></div>
+    <div class="qhead"><span>${esc(t("q"))} ${room.qi + 1}/${room.qs.length}</span><span>${cq.q[3] ? `<span class="pill hard">${esc(t("hard"))}</span> ` : ""}<span class="pill">${esc(catOf(room.cat)[lang])}</span></span></div>
     <div class="banner ${ok ? "ok" : "no"} pop">${esc(ok ? `${t("correct")} +${myGain}` : mine ? t("wrong") : t("late"))}</div>
     <div class="question" style="min-height:0">${esc(lang === "km" ? cq.q[1] : cq.q[0])}</div>
     <div class="answers">${cq.order.map((orig, k) => `
@@ -316,7 +316,10 @@ function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.fl
 function startGame() {
   busyKey = "";
   const c = catOf(room.cat);
-  const qs = shuffle(c.qs.map((_, i) => i)).slice(0, nQ()).map(i => ({ i, o: shuffle([0, 1, 2, 3]) }));
+  const n = nQ(), idx = c.qs.map((_, i) => i);
+  const hard = shuffle(idx.filter(i => c.qs[i][3])), easy = shuffle(idx.filter(i => !c.qs[i][3]));
+  const nh = Math.min(hard.length, Math.floor(n / 2));
+  const qs = shuffle([...hard.slice(0, nh), ...easy.slice(0, n - nh)]).map(i => ({ i, o: shuffle([0, 1, 2, 3]) }));
   const scores = {}; Object.keys(room.players || {}).forEach(id => scores[id] = { s: 0, g: 0 });
   update(ref(db, `rooms/${code}`), { status: "question", qi: 0, qs, scores, answers: null, qStart: serverTimestamp(), revealAt: null }).catch(netFail);
 }
@@ -330,6 +333,7 @@ function revealNow() {
     if (a && a.c === rightK) {
       const DUR = DURf(), used = Math.min(DUR, Math.max(0, (a.at || 0) - (room.qStart || 0)));
       g = 500 + Math.round(500 * (DUR - used) / DUR);
+      if (catOf(room.cat).qs[room.qs[room.qi].i]?.[3]) g *= 2;
     }
     upd[`scores/${id}`] = { s: prev + g, g };
   }

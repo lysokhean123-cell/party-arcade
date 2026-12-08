@@ -75,3 +75,4 @@ input.code{text-transform:uppercase;letter-spacing:8px;font-size:28px;text-align
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
 .pop{animation:pop .25s ease-out}
+.pill.hard{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}

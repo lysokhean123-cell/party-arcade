@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Party Arcade</title>
+<meta name="description" content="A party arcade of mini games played together on your phones. Start with Trivia: 10 categories, English or Khmer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <button class="logo" id="home" type="button" aria-label="Arcade home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="17" rx="8" fill="#ffc23d"/><rect x="3" y="9" width="26" height="6" rx="3" fill="#ffd97a"/><circle cx="11" cy="18" r="3" fill="#2b1408"/><circle cx="22" cy="16.5" r="1.8" fill="#e8433a"/><circle cx="24.5" cy="19.5" r="1.8" fill="#2f7de1"/></svg>
+      <span data-t="arcade"></span>
+    </button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button><button type="button" data-lang="km">ខ្មែរ</button>
+    </div>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <p class="foot" data-t="foot"></p>
+</div>
+<script src="questions.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

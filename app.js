@@ -2,14 +2,17 @@ import { auth, db, configured } from "./fb.js";
 import { signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { ref, get, set, update, remove, onValue, serverTimestamp, onDisconnect } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
-const QS = 15;            // questions per round
-const DUR = 15000;        // ms to answer
+const COUNTS = [5, 10, 15, 20];    // questions per round the host can pick
+const TIMES = [15, 30, 45, 60];    // seconds per question the host can pick
+const nQ = () => COUNTS.includes(room?.n) ? room.n : 15;
+const secs = () => TIMES.includes(room?.secs) ? room.secs : 15;
+const DURf = () => secs() * 1000;
 const REVEAL = 8000;      // ms on the answer screen before the next question
 const MAX = 8;            // players per room
 
 const T = {
-  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"4 choices · 15 questions · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later." },
-  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"ជម្រើស៤ · ១៥សំណួរ · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។" }
+  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"4 choices · pick your timer and number of questions · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", howMany:"Number of questions", sec:"s" },
+  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"ជម្រើស៤ · ជ្រើសរើសពេលវេលា និងចំនួនសំណួរ · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", howMany:"ចំនួនសំណួរ", sec:" វិនាទី" }
 };
 
 const ICON = {
@@ -143,6 +146,12 @@ function renderLobby() {
               : `<p class="cat on" style="cursor:default"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[catOf(cat).id]}</svg>${esc(catOf(cat)[lang])}</p>`}
     </div>
     <div class="card">
+      <h2>${esc(t("timeQ"))}</h2>
+      ${host ? `<div class="seg">${TIMES.map(v => `<button type="button" class="cat ${v === secs() ? "on" : ""}" data-secs="${v}" aria-pressed="${v === secs()}">${v}${esc(t("sec"))}</button>`).join("")}</div>` : `<p class="pill">${secs()}${esc(t("sec"))}</p>`}
+      <h2>${esc(t("howMany"))}</h2>
+      ${host ? `<div class="seg">${COUNTS.map(v => `<button type="button" class="cat ${v === nQ() ? "on" : ""}" data-n="${v}" aria-pressed="${v === nQ()}">${v}</button>`).join("")}</div>` : `<p class="pill">${nQ()}</p>`}
+    </div>
+    <div class="card">
       <h2>${esc(t("players"))} <span class="dim">${list.length}/${MAX}</span></h2>
       ${playerRows(list, { kickable: host })}
       ${host ? `<p class="dim">${esc(t("best"))}</p><button class="btn" id="startg" type="button">${esc(t("start"))}</button>` : `<p class="dim">${esc(t("waitHost"))}</p>`}
@@ -150,6 +159,8 @@ function renderLobby() {
     <button class="btn ghost" id="lv" type="button">${esc(t(host ? "closeRoom" : "leave"))}</button>`;
   if (host) {
     $view.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => update(ref(db, `rooms/${code}`), { cat: b.dataset.cat }).catch(netFail));
+    $view.querySelectorAll("[data-secs]").forEach(b => b.onclick = () => update(ref(db, `rooms/${code}`), { secs: +b.dataset.secs }).catch(netFail));
+    $view.querySelectorAll("[data-n]").forEach(b => b.onclick = () => update(ref(db, `rooms/${code}`), { n: +b.dataset.n }).catch(netFail));
     document.getElementById("startg").onclick = startGame;
   }
   bindKicks();
@@ -166,7 +177,7 @@ function renderQuestion() {
   const cq = currentQ(); if (!cq) return;
   const mine = room.answers?.[room.qi]?.[uid];
   const elapsed = now() - (room.qStart || now());
-  const late = !mine && elapsed > DUR;
+  const late = !mine && elapsed > DURf();
   $view.innerHTML = `
     <div class="qhead"><span>${esc(t("q"))} ${room.qi + 1}/${room.qs.length}</span><span class="pill">${esc(catOf(room.cat)[lang])}</span></div>
     <div class="timer" aria-hidden="true"><i id="bar"></i></div>
@@ -222,7 +233,7 @@ function startTick() {
   const loop = () => {
     if (!room) return;
     if (room.status === "question") {
-      const left = Math.max(0, DUR - (now() - (room.qStart || now())));
+      const DUR = DURf(), left = Math.max(0, DUR - (now() - (room.qStart || now())));
       const bar = document.getElementById("bar"); if (bar) bar.style.transform = `scaleX(${left / DUR})`;
       if (left === 0 && !room.answers?.[room.qi]?.[uid] && !$view.querySelector(".banner")) render();
     } else if (room.status === "reveal") {
@@ -246,7 +257,7 @@ async function hostRoom(name) {
       c = Array.from({ length: 4 }, () => ABC[Math.floor(Math.random() * ABC.length)]).join("");
       if (!(await get(ref(db, `rooms/${c}/host`))).exists()) break;
     }
-    await set(ref(db, `rooms/${c}`), { host: uid, status: "lobby", cat: "general", created: serverTimestamp() });
+    await set(ref(db, `rooms/${c}`), { host: uid, status: "lobby", cat: "general", n: 15, secs: 15, created: serverTimestamp() });
     await set(ref(db, `rooms/${c}/players/${uid}`), { name, lang, on: true });
     enter(c);
   } catch (e) { netFail(e); }
@@ -305,7 +316,7 @@ function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.fl
 function startGame() {
   busyKey = "";
   const c = catOf(room.cat);
-  const qs = shuffle(c.qs.map((_, i) => i)).slice(0, QS).map(i => ({ i, o: shuffle([0, 1, 2, 3]) }));
+  const qs = shuffle(c.qs.map((_, i) => i)).slice(0, nQ()).map(i => ({ i, o: shuffle([0, 1, 2, 3]) }));
   const scores = {}; Object.keys(room.players || {}).forEach(id => scores[id] = { s: 0, g: 0 });
   update(ref(db, `rooms/${code}`), { status: "question", qi: 0, qs, scores, answers: null, qStart: serverTimestamp(), revealAt: null }).catch(netFail);
 }
@@ -317,7 +328,7 @@ function revealNow() {
     const a = ans[id], prev = room.scores?.[id]?.s || 0;
     let g = 0;
     if (a && a.c === rightK) {
-      const used = Math.min(DUR, Math.max(0, (a.at || 0) - (room.qStart || 0)));
+      const DUR = DURf(), used = Math.min(DUR, Math.max(0, (a.at || 0) - (room.qStart || 0)));
       g = 500 + Math.round(500 * (DUR - used) / DUR);
     }
     upd[`scores/${id}`] = { s: prev + g, g };
@@ -345,7 +356,7 @@ function hostDuties() {
     const ids = Object.entries(room.players || {}).filter(([, p]) => p.on !== false).map(([id]) => id);
     const ans = room.answers?.[room.qi] || {};
     if (ids.length && ids.every(id => ans[id])) return revealNow();
-    hostTimer = setTimeout(() => room && revealNow(), Math.max(0, DUR + 400 - (now() - (room.qStart || now()))));
+    hostTimer = setTimeout(() => room && revealNow(), Math.max(0, DURf() + 400 - (now() - (room.qStart || now()))));
   } else if (room.status === "reveal") {
     hostTimer = setTimeout(() => room && nextQuestion(), Math.max(0, REVEAL - (now() - (room.revealAt || now()))));
   }

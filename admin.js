@@ -8,7 +8,7 @@ const ago = ms => { const m = Math.round((Date.now() - ms) / 60000); return m < 
 let current = null;
 setInterval(() => current && rooms && !denied && render(current), 60000);
 let rooms = null, open = true, denied = false, unsubs = [];
-const STATUS = { lobby: "In lobby", question: "Playing", reveal: "Playing", end: "Finished" };
+const STATUS = { lobby: "In lobby", question: "Playing", reveal: "Playing", end: "Finished", i_word: "Playing", i_turns: "Playing", i_vote: "Voting", i_guess: "Voting", i_result: "Playing" };
 
 function signedOut() {
   $v.innerHTML = `<div class="card"><h2>Admin sign-in</h2><p class="dim">Only the arcade owner's Google account can open this page.</p><button class="btn" id="si" type="button">Sign in with Google</button><p class="err" id="er" role="alert"></p></div>`;
@@ -37,8 +37,8 @@ function render(user) {
       const ps = Object.entries(r.players || {});
       const host = r.players?.[r.host]?.name || "(host left)";
       return `<div class="card room">
-        <div class="top"><span class="rc">${esc(code)}</span><span class="pill">${esc(STATUS[r.status] || r.status)}${r.status === "question" || r.status === "reveal" ? ` · Q${(r.qi || 0) + 1}` : ""}</span></div>
-        <p class="dim">Host: ${esc(host)} · ${esc(r.cat || "general")} · created ${r.created ? ago(r.created) : "just now"}</p>
+        <div class="top"><span class="rc">${esc(code)}</span><span class="pill">${esc(STATUS[r.status] || r.status)}${r.status === "question" || r.status === "reveal" ? ` · Q${(r.qi || 0) + 1}` : ""}${/^i_/.test(r.status) ? ` · word ${(r.ri || 0) + 1}` : ""}</span></div>
+        <p class="dim">Host: ${esc(host)} · ${r.game === "impostor" ? `Impostor (${esc(r.mode || "draw")}) · ${esc(r.icat || "food")}` : `Trivia · ${esc(r.cat || "general")}`} · created ${r.created ? ago(r.created) : "just now"}</p>
         <ul class="players">${ps.map(([id, p]) => `<li><span class="nm">${esc(p.name)} <span class="dim">· ${p.lang === "km" ? "Khmer" : "English"}${p.on === false ? " · away" : ""}${id === r.host ? " · host" : ""}</span></span><span class="sc">${r.scores?.[id]?.s || 0}</span><button class="kick" type="button" data-room="${esc(code)}" data-kick="${esc(id)}">Kick</button></li>`).join("") || `<li class="dim">No players</li>`}</ul>
         <button class="btn small danger" type="button" data-close="${esc(code)}">Close room</button>
       </div>`;
@@ -46,9 +46,9 @@ function render(user) {
     <p class="foot">Signed in as ${esc(user.email)} · <button class="kick" id="so" type="button">Sign out</button></p>`;
   document.getElementById("tg").onclick = () => set(ref(db, "settings/open"), !open);
   document.getElementById("so").onclick = () => signOut(auth);
-  const ob = document.getElementById("old"); if (ob) ob.onclick = () => update(ref(db, "rooms"), Object.fromEntries(old.map(([c]) => [c, null])));
+  const ob = document.getElementById("old"); if (ob) ob.onclick = () => { update(ref(db, "rooms"), Object.fromEntries(old.map(([c]) => [c, null]))); update(ref(db, "ink"), Object.fromEntries(old.map(([c]) => [c, null]))).catch(() => {}); }
   $v.querySelectorAll("[data-kick]").forEach(b => b.onclick = () => update(ref(db, `rooms/${b.dataset.room}`), { [`kicked/${b.dataset.kick}`]: true, [`players/${b.dataset.kick}`]: null, [`scores/${b.dataset.kick}`]: null }));
-  $v.querySelectorAll("[data-close]").forEach(b => b.onclick = () => remove(ref(db, `rooms/${b.dataset.close}`)));
+  $v.querySelectorAll("[data-close]").forEach(b => b.onclick = () => { remove(ref(db, `ink/${b.dataset.close}`)).catch(() => {}); remove(ref(db, `rooms/${b.dataset.close}`)); });
 }
 
 if (!configured) $v.innerHTML = `<div class="card"><p>Add your Firebase settings to config.js first.</p></div>`;

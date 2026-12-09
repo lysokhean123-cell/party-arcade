@@ -1,6 +1,7 @@
 import { auth, db, configured } from "./fb.js";
 import { signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { ref, get, set, update, remove, onValue, serverTimestamp, onDisconnect } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+import { makeImpostor, T as IMP_T, RESET as IMP_RESET } from "./impostor.js";
 
 const COUNTS = [5, 10, 15, 20];    // questions per round the host can pick
 const TIMES = [15, 30, 45, 60];    // seconds per question the host can pick
@@ -14,6 +15,8 @@ const T = {
   en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"Easy and hard questions mixed · hard ones score double · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", hard:"Hard · 2× points", howMany:"Number of questions", sec:"s" },
   km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"សំណួរងាយ និងពិបាកលាយគ្នា · សំណួរពិបាកបានពិន្ទុ២ដង · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", hard:"ពិបាក · ពិន្ទុ ២ដង", howMany:"ចំនួនសំណួរ", sec:" វិនាទី" }
 };
+
+Object.assign(T.en, IMP_T.en); Object.assign(T.km, IMP_T.km);
 
 const ICON = {
   general:'<circle cx="12" cy="12" r="9" fill="#ffc23d"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14" stroke="#2b1408" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="#2b1408"/>',
@@ -36,7 +39,7 @@ const store = { get(k){ try { return localStorage.getItem(k); } catch { return n
 
 let lang = store.get("lang") === "km" ? "km" : "en";
 let uid = null, offset = 0, code = null, room = null, unsub = null, screen = "hub", err = "";
-let hostTimer = null, tick = null, busyKey = "";
+let hostTimer = null, tick = null, busyKey = "", game = "trivia";
 const t = k => T[lang][k] ?? T.en[k];
 const now = () => Date.now() + offset;
 const pick = (pair) => Array.isArray(pair) ? (lang === "km" ? pair[1] : pair[0]) : pair;
@@ -57,6 +60,7 @@ document.getElementById("home").addEventListener("click", () => { if (!code) { s
 // ---------- screens ----------
 function render() {
   applyLang();
+  if (screen !== "room") delete $view.dataset.sig;
   if (!configured) { $view.innerHTML = `<div class="card"><p>${esc(t("setup"))}</p></div>`; return; }
   if (screen === "hub") return renderHub();
   if (screen === "start") return renderStart();
@@ -77,15 +81,26 @@ function renderHub() {
         </svg>
         <b>${esc(t("trivia"))}</b><small>${esc(t("triviaSub"))}</small>
       </button>
-      ${[2,3,4,5].map(n => `<div class="booth soon" aria-disabled="true"><span class="tag">${esc(t("soon"))}</span><b>${esc(t("moreGames"))} ${n}</b></div>`).join("")}
+      <button class="booth live imp" id="go-imp" type="button">
+        <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+          <circle cx="22" cy="46" r="16" fill="#7fb8ff"/><circle cx="60" cy="40" r="20" fill="#2b1408"/><circle cx="98" cy="46" r="16" fill="#7ee0a8"/>
+          <path d="M46 37h28" stroke="#fff6e8" stroke-width="5" stroke-linecap="round"/><circle cx="52" cy="37" r="3" fill="#2b1408"/><circle cx="68" cy="37" r="3" fill="#2b1408"/>
+          <text x="60" y="53" text-anchor="middle" font-size="16" font-weight="800" fill="#ffc23d">?</text>
+          <circle cx="17" cy="43" r="2.5" fill="#2b1408"/><circle cx="27" cy="43" r="2.5" fill="#2b1408"/><circle cx="93" cy="43" r="2.5" fill="#2b1408"/><circle cx="103" cy="43" r="2.5" fill="#2b1408"/>
+          <path d="M18 51q4 4 8 0M94 51q4 4 8 0" stroke="#2b1408" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <b>${esc(t("imp"))}</b><small>${esc(t("impSub"))}</small>
+      </button>
+      ${[3,4,5,6].map(n => `<div class="booth soon" aria-disabled="true"><span class="tag">${esc(t("soon"))}</span><b>${esc(t("moreGames"))} ${n}</b></div>`).join("")}
     </div>`;
-  document.getElementById("go-trivia").onclick = () => { screen = "start"; err = ""; render(); };
+  document.getElementById("go-trivia").onclick = () => { game = "trivia"; screen = "start"; err = ""; render(); };
+  document.getElementById("go-imp").onclick = () => { game = "impostor"; screen = "start"; err = ""; render(); };
 }
 
 function renderStart() {
   const name = store.get("name") || "";
   $view.innerHTML = `
-    <h1>${esc(t("trivia"))}</h1>
+    <h1>${esc(t(game === "impostor" ? "imp" : "trivia"))}</h1>
     <form class="card" id="f-host">
       <label for="nm">${esc(t("yourName"))}</label>
       <input id="nm" maxlength="16" autocomplete="nickname" value="${esc(name)}">
@@ -125,8 +140,11 @@ function playerRows(list, { scores = false, kickable = false } = {}) {
 function bindKicks() { $view.querySelectorAll("[data-kick]").forEach(b => b.onclick = () => kick(b.dataset.kick)); }
 
 function renderRoom() {
-  if (!room) { $view.innerHTML = `<p class="dim">${esc(t("connecting"))}</p>`; return; }
+  if (!room) { delete $view.dataset.sig; $view.innerHTML = `<p class="dim">${esc(t("connecting"))}</p>`; return; }
   const st = room.status;
+  if (room.game === "impostor" && /^i_/.test(st)) return Imp.render($view);
+  delete $view.dataset.sig;
+  if (room.game === "impostor" && st === "lobby") return Imp.renderLobby($view);
   if (st === "lobby") return renderLobby();
   if (st === "question") return renderQuestion();
   if (st === "reveal") return renderReveal();
@@ -257,7 +275,10 @@ async function hostRoom(name) {
       c = Array.from({ length: 4 }, () => ABC[Math.floor(Math.random() * ABC.length)]).join("");
       if (!(await get(ref(db, `rooms/${c}/host`))).exists()) break;
     }
-    await set(ref(db, `rooms/${c}`), { host: uid, status: "lobby", cat: "general", n: 15, secs: 15, created: serverTimestamp() });
+    const base = game === "impostor"
+      ? { game: "impostor", mode: "draw", icat: "food", hint: "cat", wn: 5, ts: 15 }
+      : { game: "trivia", cat: "general", n: 15, secs: 15 };
+    await set(ref(db, `rooms/${c}`), { host: uid, status: "lobby", ...base, created: serverTimestamp() });
     await set(ref(db, `rooms/${c}/players/${uid}`), { name, lang, on: true });
     enter(c);
   } catch (e) { netFail(e); }
@@ -285,20 +306,21 @@ function enter(c) {
     if (!room) return exitRoom("closed");
     if (room.kicked?.[uid] || !room.players?.[uid]) return exitRoom("kicked");
     if (room.players[uid].on === false) set(pRef, true).catch(() => {});
+    Imp.sync();
     hostDuties();
     render();
   }, () => exitRoom("closed"));
 }
 
 function exitRoom(why) {
-  unsub?.(); unsub = null; clearTimeout(hostTimer); cancelAnimationFrame(tick);
+  unsub?.(); unsub = null; clearTimeout(hostTimer); cancelAnimationFrame(tick); Imp.exit();
   if (code && uid) onDisconnect(ref(db, `rooms/${code}/players/${uid}/on`)).cancel().catch(() => {});
   code = null; room = null; store.set("room", null); screen = why; render();
 }
 
 async function leaveRoom() {
   const c = code;
-  try { if (isHost()) await remove(ref(db, `rooms/${c}`)); else await remove(ref(db, `rooms/${c}/players/${uid}`)); } catch (e) { console.error(e); }
+  try { if (isHost()) { if (room?.game === "impostor") await Imp.clearInk(c); await remove(ref(db, `rooms/${c}`)); } else await remove(ref(db, `rooms/${c}/players/${uid}`)); } catch (e) { console.error(e); }
   exitRoom("hub");
 }
 
@@ -349,13 +371,15 @@ function nextQuestion() {
 }
 
 function playAgain() {
-  update(ref(db, `rooms/${code}`), { status: "lobby", qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null }).catch(netFail);
+  if (room.game === "impostor") Imp.clearInk(code);
+  update(ref(db, `rooms/${code}`), { status: "lobby", qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null, ...IMP_RESET }).catch(netFail);
 }
 
 // The host's phone runs the clock: reveal when everyone answered or time runs out, then move on.
 function hostDuties() {
   clearTimeout(hostTimer);
   if (!isHost()) return;
+  if (room.game === "impostor") return Imp.duties();
   if (room.status === "question") {
     const ids = Object.entries(room.players || {}).filter(([, p]) => p.on !== false).map(([id]) => id);
     const ans = room.answers?.[room.qi] || {};
@@ -365,6 +389,11 @@ function hostDuties() {
     hostTimer = setTimeout(() => room && nextQuestion(), Math.max(0, REVEAL - (now() - (room.revealAt || now()))));
   }
 }
+
+const Imp = makeImpostor({
+  get room() { return room; }, get code() { return code; }, get uid() { return uid; }, get lang() { return lang; },
+  now, t, esc, isHost, playerRows, ranked, bindKicks, leaveRoom, netFail, shuffle, store, avColor
+});
 
 // ---------- boot ----------
 render();

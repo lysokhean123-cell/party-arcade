@@ -24,6 +24,40 @@
               ".validate": "newData.child('c').isNumber() && newData.child('at').val() === now"
             }
           }
+        },
+        "done": {
+          "$k": {
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('rooms').child($code).child('turn').val() === $uid",
+              ".validate": "newData.val() === true"
+            }
+          }
+        },
+        "votes": {
+          "$ri": {
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('rooms').child($code).child('status').val() === 'i_vote' && root.child('rooms').child($code).child('players').child($uid).exists()",
+              ".validate": "newData.isString() && newData.val().length < 64"
+            }
+          }
+        },
+        "guess": {
+          "$ri": {
+            ".write": "auth != null && !data.exists() && root.child('rooms').child($code).child('imp').val() === auth.uid && root.child('rooms').child($code).child('status').val() === 'i_guess'",
+            ".validate": "newData.isNumber()"
+          }
+        }
+      }
+    },
+    "ink": {
+      ".read": "auth != null && auth.token.email === 'ADMIN_EMAIL' && auth.token.email_verified === true",
+      ".write": "auth != null && auth.token.email === 'ADMIN_EMAIL' && auth.token.email_verified === true",
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('rooms').child($code).child('host').val() === auth.uid",
+        "$k": {
+          ".write": "auth != null && root.child('rooms').child($code).child('turn').val() === auth.uid && root.child('rooms').child($code).child('status').val() === 'i_turns' && (!data.exists() || data.child('u').val() === auth.uid)",
+          ".validate": "newData.child('u').val() === auth.uid && newData.child('c').isNumber() && newData.child('p').isString() && newData.child('p').val().length < 8000"
         }
       }
     }

@@ -161,21 +161,21 @@ const CATS = [
 ["What is the fastest land animal?","តើសត្វលើគោកអ្វីដែលរត់លឿនជាងគេ?",[["Cheetah","សត្វឈីតា"],["Lion","តោ"],["Horse","សេះ"],["Deer","ក្តាន់"]]],
 ["How many legs does a spider have?","តើពីងពាងមានជើងប៉ុន្មាន?",["8","6","10","4"]],
 ["How many legs does an insect have?","តើសត្វល្អិតមានជើងប៉ុន្មាន?",["6","8","4","10"]],
-["What is a baby kangaroo called?","តើកូនកង់ហ្គូរូហៅថាអ្វី?",[["Joey","Joey"],["Cub","Cub"],["Kid","Kid"],["Calf","Calf"]]],
+["What is a baby kangaroo called?","តើកូនកង់ហ្គូរូជាភាសាអង់គ្លេសហៅថាអ្វី?",[["Joey","Joey"],["Cub","Cub"],["Kid","Kid"],["Calf","Calf"]]],
 ["Which animal can change its colour?","តើសត្វអ្វីអាចប្តូរពណ៌ខ្លួនបាន?",[["Chameleon","សត្វកាមេឡេអុង"],["Frog","កង្កែប"],["Snake","ពស់"],["Turtle","អណ្តើក"]]],
 ["What is the largest bird in the world?","តើបក្សីអ្វីធំជាងគេលើពិភពលោក?",[["Ostrich","សត្វអូទ្រុស"],["Eagle","ឥន្ទ្រី"],["Penguin","ភេនឃ្វីន"],["Peacock","ក្ងោក"]]],
 ["Which is the only mammal that can truly fly?","តើថនិកសត្វតែមួយគត់ណាដែលអាចហោះបានពិតប្រាកដ?",[["Bat","សត្វប្រចៀវ"],["Flying squirrel","កំប្រុកហោះ"],["Sugar glider","Sugar glider"],["Owl","សត្វទីទុយ"]]],
 ["How many hearts does an octopus have?","តើសត្វអុកតូពុសមានបេះដូងប៉ុន្មាន?",["3","1","2","4"]],
 ["What do giant pandas mostly eat?","តើខ្លាឃ្មុំផេនដាស៊ីអ្វីច្រើនជាងគេ?",[["Bamboo","ឫស្សី"],["Fish","ត្រី"],["Fruit","ផ្លែឈើ"],["Insects","សត្វល្អិត"]]],
 ["What is the tallest animal?","តើសត្វអ្វីខ្ពស់ជាងគេ?",[["Giraffe","សត្វហ្សីរ៉ាហ្វ"],["Elephant","ដំរី"],["Camel","អូដ្ឋ"],["Horse","សេះ"]]],
-["What is a group of lions called?","តើហ្វូងតោហៅថាអ្វី?",[["A pride","Pride"],["A pack","Pack"],["A herd","Herd"],["A flock","Flock"]]],
+["What is a group of lions called?","តើហ្វូងតោជាភាសាអង់គ្លេសហៅថាអ្វី?",[["A pride","Pride"],["A pack","Pack"],["A herd","Herd"],["A flock","Flock"]]],
 ["Which animal is called the \"ship of the desert\"?","តើសត្វអ្វីដែលគេហៅថា \"កប៉ាល់នៃវាលខ្សាច់\"?",[["Camel","អូដ្ឋ"],["Horse","សេះ"],["Elephant","ដំរី"],["Donkey","លា"]]],
 ["What is a young frog called?","តើកូនកង្កែបហៅថាអ្វី?",[["Tadpole","កូនក្អុក"],["Puppy","កូនឆ្កែ"],["Chick","កូនមាន់"],["Larva","ដង្កូវ"]]],
 ["Which animal has black and white stripes?","តើសត្វអ្វីមានឆ្នូតខ្មៅនិងស?",[["Zebra","សេះបង្កង់"],["Tiger","ខ្លា"],["Panda","ផេនដា"],["Skunk","Skunk"]]],
 ["What is an elephant's long nose called?","តើច្រមុះវែងរបស់ដំរីហៅថាអ្វី?",[["Trunk","ប្រមោយ"],["Tusk","ភ្លុក"],["Horn","ស្នែង"],["Beak","ចំពុះ"]]],
 ["Where do most wild penguins live?","តើភេនឃ្វីនព្រៃភាគច្រើនរស់នៅទីណា?",[["Southern Hemisphere","អឌ្ឍគោលខាងត្បូង"],["North Pole","ប៉ូលខាងជើង"],["Europe","អឺរ៉ុប"],["Asia","អាស៊ី"]]],
 ["What is the largest living reptile?","តើសត្វល្មូនអ្វីដែលធំជាងគេបច្ចុប្បន្ន?",[["Saltwater crocodile","ក្រពើទឹកប្រៃ"],["Komodo dragon","កូម៉ូដូ"],["Anaconda","ពស់ថ្លាន់អាណាកុនដា"],["Sea turtle","អណ្តើកសមុទ្រ"]]],
-["What is a baby cat called?","តើកូនឆ្មាហៅថាអ្វី?",[["Kitten","Kitten"],["Puppy","Puppy"],["Cub","Cub"],["Foal","Foal"]]],
+["What is a baby cat called?","តើកូនឆ្មាជាភាសាអង់គ្លេសហៅថាអ្វី?",[["Kitten","Kitten"],["Puppy","Puppy"],["Cub","Cub"],["Foal","Foal"]]],
 ["What do bees make?","តើឃ្មុំផលិតអ្វី?",[["Honey","ទឹកឃ្មុំ"],["Milk","ទឹកដោះ"],["Silk","សូត្រ"],["Cotton","កប្បាស"]]]
 ]},
 {id:"history", en:"History", km:"ប្រវត្តិសាស្ត្រ", qs:[
@@ -791,7 +791,7 @@ MORE.sports = [
 ];
 
 MORE.food = (() => {
-const from = (en, km, a) => [`${en} comes from which country?`, `តើ${km}មកពីប្រទេសណា?`, a];
+const from = (en, km, a) => [`${en} comes from which country?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}មកពីប្រទេសណា?`, a];
 return [
 ["Which fruit is yellow and curved?","តើផ្លែឈើអ្វីមានពណ៌លឿង និងកោង?",[["Banana","ចេក"],["Mango","ស្វាយ"],["Lemon","ក្រូចឆ្មា"],["Papaya","ល្ហុង"]]],
 ["What is the main ingredient of bread?","តើគ្រឿងផ្សំសំខាន់នៃនំប៉័ងគឺអ្វី?",[["Flour","ម្សៅ"],["Rice","អង្ករ"],["Sugar","ស្ករ"],["Milk","ទឹកដោះគោ"]]],
@@ -1141,7 +1141,7 @@ MORE2.countries = (() => {
 const cap = (en, km, a) => [`What is the capital of ${en}?`, `តើរាជធានីរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
 const flag = (e, a) => [`Which country's flag is this? ${e}`, `តើនេះជាទង់ជាតិប្រទេសណា? ${e}`, a];
 const cur = (en, km, a) => [`What is the currency of ${en}?`, `តើរូបិយប័ណ្ណរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
-const at = (en, km, a) => [`In which country is ${en}?`, `តើ${km}ស្ថិតនៅប្រទេសណា?`, a];
+const at = (en, km, a) => [`In which country is ${en}?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}ស្ថិតនៅប្រទេសណា?`, a];
 return [
 cap("Belgium","បែលហ្ស៊ិក",[["Brussels","ព្រុចសែល"],["Antwerp","អង់វែរ"],["Bruges","ប្រ៊ូហ្ស"],["Ghent","ហ្គេន"]]),
 cap("Denmark","ដាណឺម៉ាក",[["Copenhagen","កូប៉ិនហាក"],["Aarhus","អាហ៊ូស"],["Oslo","អូស្លូ"],["Stockholm","ស្តុកខុល"]]),
@@ -1415,7 +1415,7 @@ H(["What does \"MMA\" stand for in combat sports?","ក្នុងកីឡា�
 ];
 
 MORE2.food = (() => {
-const from = (en, km, a) => [`${en} comes from which country?`, `តើ${km}មកពីប្រទេសណា?`, a];
+const from = (en, km, a) => [`${en} comes from which country?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}មកពីប្រទេសណា?`, a];
 return [
 from("Tacos","តាកូ",[["Mexico","ម៉ិកស៊ិក"],["Spain","អេស្ប៉ាញ"],["Brazil","ប្រេស៊ីល"],["Italy","អ៊ីតាលី"]]),
 ["Fish and chips is a classic dish from…","ត្រីបំពងនិងដំឡូងបារាំងបំពង គឺជាម្ហូបបុរាណមកពី…",[["United Kingdom","អង់គ្លេស"],["France","បារាំង"],["United States","សហរដ្ឋអាមេរិក"],["Germany","អាល្លឺម៉ង់"]]],
@@ -1472,7 +1472,7 @@ H(["Which country grows the most vanilla?","តើប្រទេសណាដា
 })();
 
 MORE2.animals = [
-["What is a baby goat called?","តើកូនពពែហៅថាអ្វី?",[["Kid","Kid"],["Calf","Calf"],["Cub","Cub"],["Foal","Foal"]]],
+["What is a baby goat called?","តើកូនពពែជាភាសាអង់គ្លេសហៅថាអ្វី?",[["Kid","Kid"],["Calf","Calf"],["Cub","Cub"],["Foal","Foal"]]],
 ["What is a baby pig called?","តើកូនជ្រូកហៅជាភាសាអង់គ្លេសថាអ្វី?",[["Piglet","Piglet"],["Puppy","Puppy"],["Kitten","Kitten"],["Chick","Chick"]]],
 ["What is a baby bear called?","តើកូនខ្លាឃ្មុំហៅជាភាសាអង់គ្លេសថាអ្វី?",[["Cub","Cub"],["Kid","Kid"],["Joey","Joey"],["Calf","Calf"]]],
 ["What is a baby goose called?","តើកូនក្ងានហៅជាភាសាអង់គ្លេសថាអ្វី?",[["Gosling","Gosling"],["Duckling","Duckling"],["Cygnet","Cygnet"],["Chick","Chick"]]],
@@ -1745,14 +1745,14 @@ H(["In which year was the first iPhone released?","តើ iPhone ដំបូង
 H(["Who co-founded Microsoft with Paul Allen?","តើអ្នកណារួមបង្កើតក្រុមហ៊ុន Microsoft ជាមួយ Paul Allen?",["Bill Gates","Steve Jobs","Mark Zuckerberg","Larry Page"]]),
 H(["Who founded Amazon?","តើអ្នកណាជាស្ថាបនិកក្រុមហ៊ុន Amazon?",["Jeff Bezos","Elon Musk","Bill Gates","Jack Ma"]]),
 H(["A 60th wedding anniversary is called the … anniversary.","ខួបអាពាហ៍ពិពាហ៍ទី ៦០ ហៅថាខួប…",[["Diamond","ពេជ្រ"],["Golden","មាស"],["Platinum","ប្លាទីន"],["Pearl","គុជ"]]]),
-H(["A word that reads the same backwards, like \"level\", is called a…","ពាក្យដែលអានពីក្រោយមកមុនដូចគ្នា ដូចជា \"level\" ហៅថា…",["Palindrome","Homophone","Acronym","Anagram"]]),
+H(["A word that reads the same backwards, like \"level\", is called a…","ពាក្យដែលអានពីក្រោយមកមុនដូចគ្នា ដូចជា \"level\" ជាភាសាអង់គ្លេសហៅថា…",["Palindrome","Homophone","Acronym","Anagram"]]),
 H(["In which country is the historic city of Timbuktu?","តើទីក្រុងប្រវត្តិសាស្ត្រ Timbuktu ស្ថិតនៅប្រទេសណា?",[["Mali","ម៉ាលី"],["Morocco","ម៉ារ៉ុក"],["Egypt","អេហ្ស៊ីប"],["Kenya","កេនយ៉ា"]]])
 ];
 MORE3.countries = (() => {
 const cap = (en, km, a) => [`What is the capital of ${en}?`, `តើរាជធានីរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
 const flag = (e, a) => [`Which country's flag is this? ${e}`, `តើនេះជាទង់ជាតិប្រទេសណា? ${e}`, a];
 const cur = (en, km, a) => [`What is the currency of ${en}?`, `តើរូបិយប័ណ្ណរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
-const at = (en, km, a) => [`In which country is ${en}?`, `តើ${km}ស្ថិតនៅប្រទេសណា?`, a];
+const at = (en, km, a) => [`In which country is ${en}?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}ស្ថិតនៅប្រទេសណា?`, a];
 const city = (en, km, a) => [`In which country is the city of ${en}?`, `តើទីក្រុង${km}ស្ថិតនៅប្រទេសណា?`, a];
 return [
 cap("North Korea","កូរ៉េខាងជើង",[["Pyongyang","ព្យុងយ៉ាង"],["Seoul","សេអ៊ូល"],["Busan","ពូសាន"],["Kaesong","កេសុង"]]),
@@ -1988,7 +1988,7 @@ inF("Shrek 2","Shrek 2","which sword-fighting cat joins Shrek?","តើឆ្ម
 inF("Madagascar","Madagascar","what is the zebra called?","តើសេះបង្កង់ឈ្មោះអ្វី?",["Marty","Alex","Melman","Gloria"]),
 inF("Ice Age","Ice Age","what is the woolly mammoth called?","តើដំរីមាំម៉ូតឈ្មោះអ្វី?",["Manny","Sid","Diego","Scrat"]),
 q("What colour are the Minions?","តើ Minions មានពណ៌អ្វី?",[["Yellow","លឿង"],["Green","បៃតង"],["Blue","ខៀវ"],["Orange","ទឹកក្រូច"]]),
-inF("Kung Fu Panda","Kung Fu Panda","who is Po's red panda teacher?","តើគ្រូខ្លាឃ្មុំក្រហមរបស់ Po ឈ្មោះអ្វី?",["Master Shifu","Master Oogway","Tigress","Tai Lung"]),
+inF("Kung Fu Panda","Kung Fu Panda","who is Po's red panda teacher?","តើគ្រូផេនដាក្រហមរបស់ Po ឈ្មោះអ្វី?",["Master Shifu","Master Oogway","Tigress","Tai Lung"]),
 inF("How to Train Your Dragon","How to Train Your Dragon","what is the black dragon called?","តើនាគខ្មៅឈ្មោះអ្វី?",["Toothless","Smaug","Mushu","Drogon"]),
 inF("Frozen","Frozen","what magic power does Elsa have?","តើ Elsa មានអំណាចវេទមន្តអ្វី?",[["Ice and snow","ទឹកកក និងព្រិល"],["Fire","ភ្លើង"],["Flying","ហោះ"],["Talking to animals","និយាយជាមួយសត្វ"]]),
 inF("Harry Potter","Harry Potter","who is the half-giant gamekeeper of Hogwarts?","តើអ្នកណាជាអ្នកថែសួនពាក់កណ្តាលយក្សនៃ Hogwarts?",["Hagrid","Dumbledore","Filch","Snape"]),
@@ -2027,7 +2027,7 @@ inF("Squid Game","Squid Game","what is the first game the players play?","តើ
 q("Which Netflix series follows Wednesday Addams at Nevermore Academy?","តើរឿងភាគ Netflix ណានិយាយពី Wednesday Addams នៅសាលា Nevermore?",["Wednesday","Stranger Things","Riverdale","The Witcher"]),
 q("Which TV comedy is set at the Dunder Mifflin paper company?","តើរឿងកំប្លែងទូរទស្សន៍ណាកើតឡើងនៅក្រុមហ៊ុនក្រដាស Dunder Mifflin?",["The Office","Friends","Parks and Recreation","Seinfeld"]),
 inF("Friends","Friends","what is the friends' favourite coffee shop called?","តើហាងកាហ្វេដែលក្រុមមិត្តចូលចិត្តឈ្មោះអ្វី?",["Central Perk","Starbucks","The Max","Monk's Café"]),
-q("Which Pixar film is about a girl who turns into a giant red panda?","តើភាពយន្ត Pixar ណានិយាយពីក្មេងស្រីដែលប្រែក្លាយជាខ្លាឃ្មុំក្រហមយក្ស?",["Turning Red","Luca","Brave","Elemental"]),
+q("Which Pixar film is about a girl who turns into a giant red panda?","តើភាពយន្ត Pixar ណានិយាយពីក្មេងស្រីដែលប្រែក្លាយជាផេនដាក្រហមយក្ស?",["Turning Red","Luca","Brave","Elemental"]),
 q("Which Pixar film is about a boy who is secretly a sea monster in Italy?","តើភាពយន្ត Pixar ណានិយាយពីក្មេងប្រុសដែលជាសត្វសមុទ្រដោយសម្ងាត់នៅអ៊ីតាលី?",["Luca","Turning Red","Onward","Soul"]),
 q("Which Disney film, inspired by Southeast Asia, features the dragon Sisu?","តើភាពយន្ត Disney ណា ដែលបំផុសគំនិតពីអាស៊ីអាគ្នេយ៍ មាននាគឈ្មោះ Sisu?",["Raya and the Last Dragon","Mulan","Moana","Wish"]),
 q("Who played Barbie in the 2023 film Barbie?","តើអ្នកណាសម្តែងជា Barbie ក្នុងភាពយន្ត Barbie ឆ្នាំ ២០២៣?",["Margot Robbie","Emma Stone","Zendaya","Anne Hathaway"]),
@@ -2131,7 +2131,7 @@ from("the singer Shakira","អ្នកចម្រៀង Shakira",[["Colombia",
 from("Ed Sheeran","Ed Sheeran",[["United Kingdom","អង់គ្លេស"],["United States","សហរដ្ឋអាមេរិក"],["Ireland","អៀរឡង់"],["Australia","អូស្ត្រាលី"]]),
 from("Justin Bieber","Justin Bieber",[["Canada","កាណាដា"],["United States","សហរដ្ឋអាមេរិក"],["United Kingdom","អង់គ្លេស"],["Australia","អូស្ត្រាលី"]]),
 from("Rihanna","Rihanna",[["Barbados","បាបាដុស"],["Jamaica","ហ្សាម៉ាអ៊ីក"],["United States","សហរដ្ឋអាមេរិក"],["Trinidad and Tobago","ទ្រីនីដាដ និងតូបាហ្គោ"]]),
-["What are Taylor Swift's fans called?","តើអ្នកគាំទ្ររបស់ Taylor Swift ហៅថាអ្វី?",["Swifties","Beliebers","ARMY","Directioners"]],
+["What are Taylor Swift's fans called?","តើអ្នកគាំទ្ររបស់ Taylor Swift ជាភាសាអង់គ្លេសហៅថាអ្វី?",["Swifties","Beliebers","ARMY","Directioners"]],
 ["What are BLACKPINK's fans called?","តើអ្នកគាំទ្ររបស់ BLACKPINK ហៅថាអ្វី?",["BLINK","ONCE","ARMY","MY"]],
 ["Which music streaming app has a green logo?","តើកម្មវិធីស្តាប់តន្ត្រីណាមានស្លាកសញ្ញាពណ៌បៃតង?",["Spotify","Apple Music","YouTube Music","SoundCloud"]],
 ["Which website do people use most to watch music videos?","តើគេហទំព័រណាដែលមនុស្សប្រើច្រើនបំផុតដើម្បីមើលវីដេអូចម្រៀង?",["YouTube","Wikipedia","Amazon","LinkedIn"]],
@@ -2141,7 +2141,7 @@ from("Rihanna","Rihanna",[["Barbados","បាបាដុស"],["Jamaica","ហ�
 ["A \"cover\" song is…","បទ \"cover\" គឺ…",[["A new version of someone else's song","ការច្រៀងបទរបស់អ្នកដទៃឡើងវិញ"],["A song about blankets","បទចម្រៀងអំពីភួយ"],["A song's album picture","រូបគម្របអាល់ប៊ុម"],["A secret song","បទចម្រៀងសម្ងាត់"]]],
 H(["Which Khmer string instrument is shaped like a crocodile?","តើឧបករណ៍ខ្សែខ្មែរណាមានរាងដូចក្រពើ?",[["Krapeu (takhe)","ក្រពើ (តាខេ)"],["Tro","ទ្រ"],["Chapei","ចាប៉ី"],["Khim","ឃឹម"]]]),
 H(["Which female singer of Cambodia's 1960s–70s golden age was Ros Sereysothea's fellow star, famous for upbeat songs?","តើតារាចម្រៀងស្រីណាក្នុងយុគមាសទសវត្សរ៍ ១៩៦០–១៩៧០ របស់កម្ពុជា ជាតារារួមសម័យនឹងរស់ សេរីសុទ្ធា ល្បីដោយបទរាំញាប់ៗ?",[["Pen Ran","ប៉ែន រ៉ន"],["Meng Keo Pichenda","ម៉េង កែវពេជ្រចិន្តា"],["Preap Sovath","ព្រាប សុវត្ថិ"],["Him Sivorn","ហ៊ឹម ស៊ីវន"]]]),
-H(["What are Lady Gaga's fans called?","តើអ្នកគាំទ្ររបស់ Lady Gaga ហៅថាអ្វី?",["Little Monsters","Swifties","Arianators","Lovatics"]]),
+H(["What are Lady Gaga's fans called?","តើអ្នកគាំទ្ររបស់ Lady Gaga ជាភាសាអង់គ្លេសហៅថាអ្វី?",["Little Monsters","Swifties","Arianators","Lovatics"]]),
 H(["Who composed the waltz \"The Blue Danube\"?","តើអ្នកណានិពន្ធបទវ៉ាល់ \"The Blue Danube\"?",["Johann Strauss II","Franz Schubert","Joseph Haydn","Richard Wagner"]]),
 H(["Who composed the opera Carmen?","តើអ្នកណានិពន្ធអូប៉េរ៉ា Carmen?",["Georges Bizet","Giuseppe Verdi","Giacomo Puccini","Claude Debussy"]]),
 H(["Who composed \"Ride of the Valkyries\"?","តើអ្នកណានិពន្ធបទ \"Ride of the Valkyries\"?",["Richard Wagner","Johann Strauss II","Gustav Mahler","Felix Mendelssohn"]]),
@@ -2233,7 +2233,7 @@ who("Chloe Kim","sb","sw","gf","tn"),
 ["The Monaco Grand Prix is a race in which sport?","Monaco Grand Prix គឺជាការប្រណាំងក្នុងកីឡាអ្វី?",[["Formula 1","Formula 1"],["Cycling","ជិះកង់"],["Sailing","ជិះទូកក្តោង"],["Horse racing","ប្រណាំងសេះ"]]],
 ["The Kentucky Derby is a famous race for…","Kentucky Derby គឺជាការប្រណាំងល្បីសម្រាប់…",[["Horses","សេះ"],["Cars","រថយន្ត"],["Bicycles","កង់"],["Dogs","ឆ្កែ"]]],
 ["In which city is the Wimbledon tennis tournament played?","តើការប្រកួតវាយកូនបាល់ Wimbledon លេងនៅទីក្រុងណា?",["London","Paris","New York","Melbourne"]],
-["What are the Games for athletes with disabilities, held after the Olympics, called?","តើព្រឹត្តិការណ៍កីឡាសម្រាប់អត្តពលិកពិការ ដែលធ្វើបន្ទាប់ពីអូឡាំពិក ហៅថាអ្វី?",["Paralympics","Special Cup","Youth Olympics","Commonwealth Games"]],
+["What are the Games for athletes with disabilities, held after the Olympics, called?","តើព្រឹត្តិការណ៍កីឡាសម្រាប់អត្តពលិកពិការ ដែលធ្វើបន្ទាប់ពីអូឡាំពិក ជាភាសាអង់គ្លេសហៅថាអ្វី?",["Paralympics","Special Cup","Youth Olympics","Commonwealth Games"]],
 ["Which city will host the 2032 Summer Olympics?","តើទីក្រុងណានឹងធ្វើជាម្ចាស់ផ្ទះអូឡាំពិករដូវក្តៅ ២០៣២?",["Brisbane","Los Angeles","Doha","Seoul"]],
 ["The 2023 SEA Games opening ceremony was held at which new stadium in Phnom Penh?","ពិធីបើកស៊ីហ្គេម ២០២៣ ធ្វើឡើងនៅពហុកីឡដ្ឋានថ្មីណានៅភ្នំពេញ?",[["Morodok Techo National Stadium","ពហុកីឡដ្ឋានជាតិមរតកតេជោ"],["Olympic Stadium","ពហុកីឡដ្ឋានជាតិអូឡាំពិក"],["Prince Stadium","ពហុកីឡដ្ឋានព្រីនស៍"],["Smart RSN Stadium","ពហុកីឡដ្ឋាន Smart RSN"]]],
 ["Which sport is about climbing walls using small hand and foot holds?","តើកីឡាណាជាការឡើងជញ្ជាំងដោយប្រើកន្លែងតោងដៃ និងជើងតូចៗ?",[["Sport climbing","ឡើងជញ្ជាំង"],["Gymnastics","កាយសម្ព័ន្ធ"],["Parkour","ប៉ាកួរ"],["Diving","លោតទឹក"]]],
@@ -2278,7 +2278,7 @@ H(["Which country hosted the first Asian Games, in 1951?","តើប្រទេ
 ];
 })();
 MORE3.food = (() => {
-const from = (en, km, a) => [`${en} comes from which country?`, `តើ${km}មកពីប្រទេសណា?`, a];
+const from = (en, km, a) => [`${en} comes from which country?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}មកពីប្រទេសណា?`, a];
 const C = {ch:["Switzerland","ស្វីស"],hu:["Hungary","ហុងគ្រី"],es:["Spain","អេស្ប៉ាញ"],fr:["France","បារាំង"],pl:["Poland","ប៉ូឡូញ"],de:["Germany","អាល្លឺម៉ង់"],sc:["Scotland","ស្កុតឡេន"],ca:["Canada","កាណាដា"],pe:["Peru","ប៉េរូ"],br:["Brazil","ប្រេស៊ីល"],in:["India","ឥណ្ឌា"],id:["Indonesia","ឥណ្ឌូណេស៊ី"],vn:["Vietnam","វៀតណាម"],jp:["Japan","ជប៉ុន"],kr:["Korea","កូរ៉េ"],cn:["China","ចិន"],my:["Malaysia","ម៉ាឡេស៊ី"],ph:["Philippines","ហ្វីលីពីន"],gr:["Greece","ក្រិក"],at:["Austria","អូទ្រីស"],it:["Italy","អ៊ីតាលី"],th:["Thailand","ថៃ"],mx:["Mexico","ម៉ិកស៊ិក"],us:["United States","សហរដ្ឋអាមេរិក"],ru:["Russia","រុស្ស៊ី"],tr:["Turkey","តួកគី"],uk:["England","អង់គ្លេស"],tw:["Taiwan","តៃវ៉ាន់"]};
 const f = (en, km, ...k) => from(en, km, k.map(x => C[x]));
 return [
@@ -2366,7 +2366,7 @@ H(["Tapioca comes from which plant's root?","ម្សៅតាពីអូក�
 H(["Tahini is a paste made from…","Tahini គឺជាទឹកខាប់ធ្វើពី…",[["Sesame seeds","គ្រាប់ល្ង"],["Chickpeas","សណ្តែកកួរ"],["Peanuts","សណ្តែកដី"],["Sunflower seeds","គ្រាប់ផ្កាឈូករ័ត្ន"]]]),
 H(["Which Mexican sauce is made with chillies and chocolate?","តើទឹកជ្រលក់ម៉ិកស៊ិកណាធ្វើជាមួយម្ទេស និងសូកូឡា?",["Mole","Salsa","Guacamole","Pico de gallo"]]),
 H(["Which Japanese soup stock is made from kelp and bonito flakes?","តើទឹកស៊ុបជប៉ុនណាធ្វើពីសារាយ kelp និងបន្ទះត្រីបូនីតូ?",["Dashi","Miso","Ponzu","Mirin"]]),
-H(["What are the many small side dishes served with a Korean meal called?","តើម្ហូបបន្ទាប់បន្សំតូចៗជាច្រើនដែលដាក់មកជាមួយអាហារកូរ៉េ ហៅថាអ្វី?",["Banchan","Bulgogi","Japchae","Gimbap"]]),
+H(["What are the many small side dishes served with a Korean meal called?","តើម្ហូបបន្ទាប់បន្សំតូចៗជាច្រើនដែលដាក់មកជាមួយអាហារកូរ៉េ ជាភាសាអង់គ្លេសហៅថាអ្វី?",["Banchan","Bulgogi","Japchae","Gimbap"]]),
 H(["Which Indonesian food is a firm cake of fermented soybeans?","តើអាហារឥណ្ឌូណេស៊ីណាជាដុំសណ្តែកសៀងផ្អាប់រឹង?",["Tempeh","Tofu","Natto","Miso"]]),
 H(["Hollandaise sauce is made from egg yolks, lemon juice and…","ទឹកជ្រលក់ Hollandaise ធ្វើពីស្ងោរពងមាន់ ទឹកក្រូចឆ្មា និង…",[["Butter","ប៊ឺ"],["Tomato","ប៉េងប៉ោះ"],["Soy sauce","ទឹកស៊ីអ៊ីវ"],["Cream cheese","ឈីសក្រែម"]]]),
 H(["Poke, a bowl of raw fish, comes from which US state?","Poke ចានត្រីស្រស់ មកពីរដ្ឋណានៃសហរដ្ឋអាមេរិក?",["Hawaii","California","Florida","Alaska"]]),
@@ -2600,7 +2600,7 @@ H(q("Which woman ruled ancient Egypt as a full pharaoh around 1470 BC?","តើ�
 MORE3.cambodia = (() => {
 const A = (en, km) => [en, km];
 const q = (en, km, a) => [en, km, a];
-const w = (en, km, a) => [`What does the Khmer word "${en}" mean?`, `តើពាក្យខ្មែរ "${km}" មានន័យថាអ្វី?`, a];
+const w = (en, km, a) => [`What does the Khmer word "${en}" mean?`, `តើពាក្យ "${km}" ជាភាសាអង់គ្លេសថាអ្វី?`, a.map(x => Array.isArray(x) ? [x[0], x[0]] : x)];
 return [
 w("pteah","ផ្ទះ",[A("House","ផ្ទះ"),A("School","សាលារៀន"),A("Road","ផ្លូវ"),A("Market","ផ្សារ")]),
 w("sala rien","សាលារៀន",[A("School","សាលារៀន"),A("Hospital","មន្ទីរពេទ្យ"),A("Pagoda","វត្ត"),A("Library","បណ្ណាល័យ")]),
@@ -2657,7 +2657,7 @@ q("Which riverside town has a famous \"Durian Roundabout\"?","តើទីក្
 q("What is a \"motodop\"?","តើ \"ម៉ូតូឌុប\" ជាអ្វី?",[A("A motorbike taxi","ម៉ូតូរត់ឈ្នួល"),A("A boat taxi","ទូករត់ឈ្នួល"),A("A street food stall","តូបលក់ម្ហូបតាមផ្លូវ"),A("A rice field","ស្រែ")]),
 q("Bou Sra Waterfall is in which province?","តើទឹកធ្លាក់ប៊ូស្រាស្ថិតនៅខេត្តណា?",[A("Mondulkiri","មណ្ឌលគិរី"),A("Kampot","កំពត"),A("Takeo","តាកែវ"),A("Prey Veng","ព្រៃវែង")]),
 q("Ratanakiri province is known for its red soil and…","ខេត្តរតនគិរីល្បីដោយដីក្រហម និង…",[A("Gemstones","ត្បូង"),A("Beaches","ឆ្នេរ"),A("Snowy peaks","កំពូលភ្នំព្រិល"),A("Salt fields","ស្រែអំបិល")]),
-q("Which island next to Phnom Penh is called \"Diamond Island\"?","តើកោះណាក្បែរភ្នំពេញត្រូវបានហៅថា \"កោះពេជ្រ\"?",[A("Koh Pich","កោះពេជ្រ"),A("Koh Dach","កោះដាច់"),A("Koh Rong","កោះរ៉ុង"),A("Koh Kong","កោះកុង")]),
+q("Which island next to Phnom Penh is called \"Diamond Island\"?","តើកោះណាក្បែរភ្នំពេញ ដែលជាភាសាអង់គ្លេសហៅថា \"Diamond Island\"?",[A("Koh Pich","កោះពេជ្រ"),A("Koh Dach","កោះដាច់"),A("Koh Rong","កោះរ៉ុង"),A("Koh Kong","កោះកុង")]),
 q("What is a \"neak ta\" in Khmer belief?","តើ \"អ្នកតា\" ក្នុងជំនឿខ្មែរជាអ្វី?",[A("A guardian spirit of a place","វិញ្ញាណការពារទីកន្លែង"),A("A type of rice","ប្រភេទអង្ករ"),A("A temple dancer","អ្នករាំក្នុងប្រាសាទ"),A("A boat","ទូក")]),
 q("Many Khmer homes have a small house on a pole outside. What is it for?","ផ្ទះខ្មែរជាច្រើនមានផ្ទះតូចលើបង្គោលនៅខាងក្រៅ។ តើវាសម្រាប់អ្វី?",[A("Offerings to spirits","សែនព្រេនដល់វិញ្ញាណ"),A("Storing rice","ទុកអង្ករ"),A("Keeping birds","ចិញ្ចឹមបក្សី"),A("Mail","សំបុត្រ")]),
 q("Traditional Khmer village houses are built…","ផ្ទះប្រពៃណីខ្មែរនៅភូមិត្រូវបានសាងសង់…",[A("On stilts","លើសសរខ្ពស់"),A("Underground","ក្រោមដី"),A("On boats only","លើទូកតែប៉ុណ្ណោះ"),A("From snow","ពីព្រិល")]),
@@ -2671,7 +2671,7 @@ q("The border town of Poipet is in which province?","តើក្រុងប៉
 q("Phnom Penh's Independence Monument was built to celebrate independence from…","វិមានឯករាជ្យនៅភ្នំពេញត្រូវបានសាងសង់ដើម្បីអបអរឯករាជ្យពី…",[A("France","បារាំង"),A("Thailand","ថៃ"),A("Japan","ជប៉ុន"),A("Britain","អង់គ្លេស")]),
 q("Where in Angkor Wat are the long stone carvings (bas-reliefs) of battles?","តើចម្លាក់ថ្មវែងៗ (bas-relief) នៃសមរភូមិនៅត្រង់ណានៃអង្គរវត្ត?",[A("On the outer gallery walls","លើជញ្ជាំងរោងខាងក្រៅ"),A("On the roof","លើដំបូល"),A("Under the moat","ក្រោមគូទឹក"),A("On the floor","លើកម្រាលឥដ្ឋ")]),
 q("What is an apsara?","តើអប្សរាជាអ្វី?",[A("A heavenly female dancer","ទេពអប្សរ/នារីរាំស្ថានសួគ៌"),A("A temple guard","អ្នកយាមប្រាសាទ"),A("A type of boat","ប្រភេទទូក"),A("A royal crown","មកុដស្តេច")]),
-q("What does the Khmer word \"dey\" mean?","តើពាក្យខ្មែរ \"ដី\" មានន័យថាអ្វី?",[A("Land or earth","ដី"),A("Sky","មេឃ"),A("Fire","ភ្លើង"),A("Water","ទឹក")]),
+q("What does the Khmer word \"dey\" mean?","តើពាក្យ \"ដី\" ជាភាសាអង់គ្លេសថាអ្វី?",[A("Land or earth","Land or earth"),A("Sky","Sky"),A("Fire","Fire"),A("Water","Water")]),
 H(q("Which ancient Khmer martial art did UNESCO list as heritage in 2022?","តើក្បាច់គុនខ្មែរបុរាណណាដែល UNESCO បានចុះបញ្ជីជាបេតិកភណ្ឌនៅឆ្នាំ ២០២២?",[A("Kun Lbokator","គុនល្បុក្កតោ"),A("Kun Khmer","គុនខ្មែរ"),A("Muay Thai","មាយថៃ"),A("Pencak silat","ប៉េនចាក់ស៊ីឡាត់")])),
 H(q("The chapei dang veng, put on UNESCO's heritage list in 2016, is a…","ចាប៉ីដងវែង ដែលចុះបញ្ជី UNESCO នៅឆ្នាំ ២០១៦ គឺជា…",[A("Long-necked lute","ឧបករណ៍ភ្លេងខ្សែដងវែង"),A("Bamboo flute","ខ្លុយឫស្សី"),A("Bronze gong","គងសំរិទ្ធ"),A("Shadow puppet","អាយ៉ងស្បែក")])),
 H(q("What is the first day of Khmer New Year called?","តើថ្ងៃទីមួយនៃបុណ្យចូលឆ្នាំខ្មែរហៅថាអ្វី?",[A("Maha Sangkran","មហាសង្ក្រាន្ត"),A("Virak Vanabat","វារៈវ័នបត"),A("Vearak Loeng Sak","វារៈឡើងស័ក"),A("Pchum Ben","ភ្ជុំបិណ្ឌ")])),
@@ -2738,9 +2738,9 @@ q("Which vehicle takes sick people to hospital?","តើយានណាដឹក
 q("What is the opposite of \"open\"?","តើពាក្យផ្ទុយនៃ \"បើក\" ជាអ្វី?",[A("Closed","បិទ"),A("Wide","ធំទូលាយ"),A("Empty","ទទេ"),A("Soft","ទន់")]),
 q("What is the opposite of \"fast\"?","តើពាក្យផ្ទុយនៃ \"លឿន\" ជាអ្វី?",[A("Slow","យឺត"),A("Quick","រហ័ស"),A("Long","វែង"),A("Hard","រឹង")]),
 q("What is the opposite of \"happy\"?","តើពាក្យផ្ទុយនៃ \"សប្បាយ\" ជាអ្វី?",[A("Sad","ក្រៀមក្រំ"),A("Glad","រីករាយ"),A("Funny","កំប្លែង"),A("Tired","ហត់")]),
-q("What is the plural of \"foot\"?","តើពហុវចនៈនៃ \"foot\" ជាអ្វី?",["Feet","Foots","Feets","Footes"]),
-q("What is the plural of \"tooth\"?","តើពហុវចនៈនៃ \"tooth\" ជាអ្វី?",["Teeth","Tooths","Teeths","Toothes"]),
-q("What is the past tense of \"eat\"?","តើអតីតកាលនៃ \"eat\" ជាអ្វី?",["Ate","Eated","Eaten","Eat"]),
+q("What is the plural of \"foot\"?","តើពហុវចនៈនៃពាក្យអង់គ្លេស \"foot\" ជាអ្វី?",["Feet","Foots","Feets","Footes"]),
+q("What is the plural of \"tooth\"?","តើពហុវចនៈនៃពាក្យអង់គ្លេស \"tooth\" ជាអ្វី?",["Teeth","Tooths","Teeths","Toothes"]),
+q("What is the past tense of \"eat\"?","តើអតីតកាលនៃពាក្យអង់គ្លេស \"eat\" ជាអ្វី?",["Ate","Eated","Eaten","Eat"]),
 q("How many sides does a rectangle have?","តើចតុកោណកែងមានប៉ុន្មានជ្រុង?",["4","3","5","6"]),
 q("What shape has no corners at all?","តើរាងអ្វីគ្មានជ្រុងសោះ?",[A("Circle","រង្វង់"),A("Square","ការេ"),A("Triangle","ត្រីកោណ"),A("Star","ផ្កាយ")]),
 q("What is the 3D shape of a ball called?","តើរាង 3D នៃបាល់ហៅថាអ្វី?",[A("Sphere","ស្វ៊ែរ"),A("Cube","គូប"),A("Cone","កោន"),A("Cylinder","ស៊ីឡាំង")]),
@@ -2809,7 +2809,7 @@ H(q("The Prime Meridian (0° longitude) passes through which city?","ខ្ស�
 H(q("Which line of latitude is at 23.5° north?","តើខ្សែស្របណានៅ ២៣,៥° ខាងជើង?",[A("Tropic of Cancer","ខ្សែត្រូពិចកក៌ដ"),A("Tropic of Capricorn","ខ្សែត្រូពិចមករ"),A("Arctic Circle","រង្វង់អាក់ទិក"),A("Equator","ខ្សែអេក្វាទ័រ")])),
 H(q("A word made from the first letters of other words, like \"NASA\", is called an…","ពាក្យដែលបង្កើតពីអក្សរដំបូងនៃពាក្យផ្សេងៗ ដូចជា \"NASA\" ហៅថា…",[A("Acronym","អក្សរកាត់ (Acronym)"),A("Antonym","ពាក្យផ្ទុយ"),A("Synonym","ពាក្យដូចន័យ"),A("Homonym","ពាក្យដូចសំឡេង")])),
 H(q("Which English word has all five vowels in alphabetical order?","តើពាក្យអង់គ្លេសណាមានស្រៈទាំងប្រាំតាមលំដាប់អក្ខរក្រម?",["Facetious","Education","Sequoia","Dialogue"])),
-H(q("A sentence that uses every letter of the alphabet is called a…","ប្រយោគដែលប្រើគ្រប់អក្សរនៃអក្ខរក្រម ហៅថា…",["Pangram","Palindrome","Anagram","Haiku"])),
+H(q("A sentence that uses every letter of the alphabet is called a…","ប្រយោគដែលប្រើគ្រប់អក្សរនៃអក្ខរក្រម ជាភាសាអង់គ្លេសហៅថា…",["Pangram","Palindrome","Anagram","Haiku"])),
 H(q("Rearranging \"listen\" makes \"silent\". This is called an…","ការរៀបអក្សរ \"listen\" ឡើងវិញបាន \"silent\"។ នេះហៅថា…",["Anagram","Acronym","Antonym","Alliteration"])),
 H(q("How many letters are in the Greek alphabet?","តើអក្ខរក្រមក្រិកមានប៉ុន្មានតួអក្សរ?",["24","26","22","28"])),
 H(q("What is the last letter of the Greek alphabet?","តើអក្សរចុងក្រោយនៃអក្ខរក្រមក្រិកជាអ្វី?",["Omega","Zeta","Alpha","Sigma"])),
@@ -2822,7 +2822,7 @@ const A = (en, km) => [en, km];
 const cap = (en, km, a) => [`What is the capital of ${en}?`, `តើរាជធានីរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
 const flag = (e, a) => [`Which country's flag is this? ${e}`, `តើនេះជាទង់ជាតិប្រទេសណា? ${e}`, a];
 const cur = (en, km, a) => [`What is the currency of ${en}?`, `តើរូបិយប័ណ្ណរបស់ប្រទេស${km}គឺជាអ្វី?`, a];
-const at = (en, km, a) => [`In which country is ${en}?`, `តើ${km}ស្ថិតនៅប្រទេសណា?`, a];
+const at = (en, km, a) => [`In which country is ${en}?`, `តើ${/^[A-Za-z]/.test(km) ? ' ' : ''}${km}${/[A-Za-z\u00C0-\u024F)]$/.test(km) ? ' ' : ''}ស្ថិតនៅប្រទេសណា?`, a];
 const city = (en, km, a) => [`In which country is the city of ${en}?`, `តើទីក្រុង${km}ស្ថិតនៅប្រទេសណា?`, a];
 const C = {jp:A("Japan","ជប៉ុន"),cn:A("China","ចិន"),kr:A("South Korea","កូរ៉េខាងត្បូង"),th:A("Thailand","ថៃ"),vn:A("Vietnam","វៀតណាម"),la:A("Laos","ឡាវ"),mm:A("Myanmar","មីយ៉ាន់ម៉ា"),my:A("Malaysia","ម៉ាឡេស៊ី"),id:A("Indonesia","ឥណ្ឌូណេស៊ី"),ph:A("Philippines","ហ្វីលីពីន"),sg:A("Singapore","សិង្ហបុរី"),in:A("India","ឥណ្ឌា"),pk:A("Pakistan","ប៉ាគីស្ថាន"),np:A("Nepal","នេប៉ាល់"),us:A("United States","សហរដ្ឋអាមេរិក"),ca:A("Canada","កាណាដា"),mx:A("Mexico","ម៉ិកស៊ិក"),br:A("Brazil","ប្រេស៊ីល"),ar:A("Argentina","អាហ្សង់ទីន"),cl:A("Chile","ឈីលី"),pe:A("Peru","ប៉េរូ"),co:A("Colombia","កូឡុំប៊ី"),uk:A("United Kingdom","ចក្រភពអង់គ្លេស"),fr:A("France","បារាំង"),de:A("Germany","អាល្លឺម៉ង់"),it:A("Italy","អ៊ីតាលី"),es:A("Spain","អេស្ប៉ាញ"),pt:A("Portugal","ព័រទុយហ្គាល់"),nl:A("Netherlands","ហូឡង់"),be:A("Belgium","បែលហ្ស៊ិក"),dk:A("Denmark","ដាណឺម៉ាក"),se:A("Sweden","ស៊ុយអែត"),no:A("Norway","ន័រវែស"),fi:A("Finland","ហ្វាំងឡង់"),ie:A("Ireland","អៀរឡង់"),at:A("Austria","អូទ្រីស"),ch:A("Switzerland","ស្វីស"),pl:A("Poland","ប៉ូឡូញ"),ro:A("Romania","រូម៉ានី"),hu:A("Hungary","ហុងគ្រី"),gr:A("Greece","ក្រិក"),tr:A("Turkey","តួកគី"),ru:A("Russia","រុស្ស៊ី"),eg:A("Egypt","អេហ្ស៊ីប"),ma:A("Morocco","ម៉ារ៉ុក"),za:A("South Africa","អាហ្វ្រិកខាងត្បូង"),ng:A("Nigeria","នីហ្សេរីយ៉ា"),ke:A("Kenya","កេនយ៉ា"),gh:A("Ghana","ហ្គាណា"),tz:A("Tanzania","តង់ហ្សានី"),au:A("Australia","អូស្ត្រាលី"),nz:A("New Zealand","នូវែលសេឡង់"),ae:A("United Arab Emirates","អេមីរ៉ាតអារ៉ាប់រួម"),qa:A("Qatar","កាតា"),sa:A("Saudi Arabia","អារ៉ាប៊ីសាអូឌីត"),jo:A("Jordan","ហ្ស៊កដានី"),ir:A("Iran","អ៊ីរ៉ង់"),iq:A("Iraq","អ៊ីរ៉ាក់"),is:A("Iceland","អ៊ីស្លង់"),cu:A("Cuba","គុយបា"),cz:A("Czech Republic","សាធារណរដ្ឋឆែក"),kp:A("North Korea","កូរ៉េខាងជើង"),fj:A("Fiji","ហ្វីជី"),pg:A("Papua New Guinea","ប៉ាពូញូវហ្គីណេ")};
 const o = (...k) => k.map(x => C[x]);
@@ -2907,7 +2907,7 @@ H(cur("Ukraine","អ៊ុយក្រែន",["Hryvnia","Ruble","Złoty","Lev"]
 H(cur("Romania","រូម៉ានី",["Leu","Lev","Forint","Koruna"])),
 H(cur("Mongolia","ម៉ុងហ្គោលី",["Tögrög","Tenge","Yuan","Som"])),
 H(cur("Kazakhstan","កាហ្សាក់ស្ថាន",["Tenge","Tögrög","Ruble","Som"])),
-H(cur("Georgia (the country)","ហ្សកហ្ស៊ី (ប្រទេស)",["Lari","Dram","Manat","Lira"])),
+H(cur("Georgia (the country)","ហ្សកហ្ស៊ី",["Lari","Dram","Manat","Lira"])),
 H(cur("Armenia","អាមេនី",["Dram","Lari","Manat","Rial"])),
 H(cur("Morocco","ម៉ារ៉ុក",["Dirham","Dinar","Pound","Riyal"])),
 H(cur("Peru","ប៉េរូ",["Sol","Peso","Real","Bolívar"])),
@@ -3008,7 +3008,7 @@ H(q("What are the tiny air sacs in the lungs called?","តើថង់ខ្យ�
 H(q("Which protein in red blood cells carries oxygen?","តើប្រូតេអ៊ីនណាក្នុងកោសិកាឈាមក្រហមដឹកអុកស៊ីសែន?",[A("Haemoglobin","អេម៉ូក្លូប៊ីន"),A("Insulin","អាំងស៊ុយលីន"),A("Keratin","កេរ៉ាទីន"),A("Collagen","កូឡាហ្សែន")])),
 H(q("The clear front window of the eye is called the…","កញ្ចក់ថ្លាខាងមុខនៃភ្នែកហៅថា…",[A("Cornea","កញ្ចក់ភ្នែក (Cornea)"),A("Retina","រីទីណា"),A("Iris","អ៊ីរីស"),A("Pupil","ប្រស្រីភ្នែក")])),
 H(q("The layer at the back of the eye that senses light is the…","ស្រទាប់នៅខាងក្រោយភ្នែកដែលទទួលពន្លឺគឺ…",[A("Retina","រីទីណា"),A("Cornea","កញ្ចក់ភ្នែក"),A("Lens","កែវភ្នែក"),A("Iris","អ៊ីរីស")])),
-H(q("Which organ stores bile made by the liver?","តើសរីរាង្គណាផ្ទុកទឹកប្រមាត់ដែលថ្លើមផលិត?",[A("Gallbladder","ថង់ប្រមាត់"),A("Pancreas","លំពែង"),A("Spleen","ក្រលៀនខ្ញី (Spleen)"),A("Bladder","ប្លោកនោម")])),
+H(q("Which organ stores bile made by the liver?","តើសរីរាង្គណាផ្ទុកទឹកប្រមាត់ដែលថ្លើមផលិត?",[A("Gallbladder","ថង់ប្រមាត់"),A("Pancreas","លំពែង"),A("Stomach","ក្រពះ"),A("Bladder","ប្លោកនោម")])),
 H(q("How many bones are in a newborn baby, roughly?","តើទារកទើបកើតមានឆ្អឹងប្រហែលប៉ុន្មាន?",["About 300","About 206","About 150","About 500"])),
 H(q("Which is the largest moon in the Solar System?","តើព្រះចន្ទណាធំជាងគេក្នុងប្រព័ន្ធព្រះអាទិត្យ?",[A("Ganymede","ហ្គានីមីដ"),A("Titan","ទីតាន"),A("Europa","អឺរ៉ុប៉ា"),A("The Moon","ព្រះចន្ទ")])),
 H(q("Phobos and Deimos are moons of which planet?","Phobos និង Deimos ជាព្រះចន្ទរបស់ភពណា?",[A("Mars","ភពអង្គារ"),A("Jupiter","ភពព្រហស្បតិ៍"),A("Neptune","ភពណិបទូន"),A("Venus","ភពសុក្រ")])),
@@ -3209,7 +3209,7 @@ H(q("Who composed the opera Madama Butterfly?","តើអ្នកណានិ�
 H(q("Who composed Peter and the Wolf, which teaches children the instruments of the orchestra?","តើអ្នកណានិពន្ធ Peter and the Wolf ដែលបង្រៀនកុមារអំពីឧបករណ៍ក្នុងវង់តន្ត្រី?",["Sergei Prokofiev","Tchaikovsky","Rachmaninoff","Stravinsky"])),
 H(q("Who composed the gentle piano pieces Gymnopédies?","តើអ្នកណានិពន្ធបទព្យ៉ាណូទន់ភ្លន់ Gymnopédies?",["Erik Satie","Claude Debussy","Maurice Ravel","Frédéric Chopin"])),
 H(q("Who composed the Hungarian Rhapsodies for piano?","តើអ្នកណានិពន្ធបទ Hungarian Rhapsodies សម្រាប់ព្យ៉ាណូ?",["Franz Liszt","Chopin","Brahms","Haydn"])),
-H(q("A piece for a solo instrument with an orchestra is called a…","បទសម្រាប់ឧបករណ៍ទោលមួយជាមួយវង់តន្ត្រីហៅថា…",["Concerto","Sonata","Symphony","Opera"])),
+H(q("A piece for a solo instrument with an orchestra is called a…","បទសម្រាប់ឧបករណ៍ទោលមួយជាមួយវង់តន្ត្រីជាភាសាអង់គ្លេសហៅថា…",["Concerto","Sonata","Symphony","Opera"])),
 H(q("In music, what does \"fortissimo\" mean?","ក្នុងតន្ត្រី តើ \"fortissimo\" មានន័យថាអ្វី?",[A("Very loud","ខ្លាំងណាស់"),A("Very soft","ស្រាលណាស់"),A("Very fast","លឿនណាស់"),A("Very slow","យឺតណាស់")])),
 H(q("In music, what does \"adagio\" mean?","ក្នុងតន្ត្រី តើ \"adagio\" មានន័យថាអ្វី?",[A("Slowly","យឺតៗ"),A("Quickly","លឿន"),A("Loudly","ខ្លាំង"),A("Sadly","ក្រៀមក្រំ")])),
 H(q("How many semitones are in one octave?","តើមួយអុកតាវមានកន្លះសំឡេង (semitone) ប៉ុន្មាន?",["12","8","7","10"])),
@@ -3519,26 +3519,26 @@ q("A whale is a…","ត្រីបាឡែន គឺជា…",[A("Mammal","�
 q("A shark is a…","ត្រីឆ្លាម គឺជា…",[A("Fish","ត្រី"),A("Mammal","ថនិកសត្វ"),A("Reptile","សត្វល្មូន"),A("Bird","បក្សី")]),
 q("A penguin is a kind of…","ភេនឃ្វីន គឺជាប្រភេទ…",[A("Bird","បក្សី"),A("Fish","ត្រី"),A("Mammal","ថនិកសត្វ"),A("Reptile","សត្វល្មូន")]),
 q("A crocodile is a kind of…","ក្រពើ គឺជាប្រភេទ…",[A("Reptile","សត្វល្មូន"),A("Amphibian","សត្វពីរជីវិត"),A("Fish","ត្រី"),A("Mammal","ថនិកសត្វ")]),
-H(q("What is a group of hyenas called?","តើហ្វូងឆ្កែព្រៃហៀណាហៅថាអ្វី?",["A cackle","A crash","A tower","A bloat"])),
-H(q("What is a group of rhinoceroses called?","តើហ្វូងរមាសហៅថាអ្វី?",["A crash","A cackle","A pride","A gaggle"])),
-H(q("What is a group of giraffes called?","តើហ្វូងហ្សីរ៉ាហ្វហៅថាអ្វី?",["A tower","A crash","A parliament","A pod"])),
-H(q("What is a group of hippos called?","តើហ្វូងសេះទឹកហៅថាអ្វី?",["A bloat","A tower","A murder","A business"])),
-H(q("What is a group of ferrets called?","តើហ្វូង ferret ហៅថាអ្វី?",["A business","A bloat","A dazzle","A pride"])),
-H(q("What is a group of ravens called?","តើហ្វូងក្អែកធំ (Raven) ហៅថាអ្វី?",["An unkindness","A parliament","A gaggle","A crash"])),
-H(q("What is a baby hare called?","តើកូនទន្សាយព្រៃ (Hare) ហៅថាអ្វី?",["A leveret","A kit","A cygnet","A joey"])),
-H(q("What is a young eel called?","តើកូនអន្ទង់ហៅថាអ្វី?",["An elver","A fry","A spat","A squab"])),
-H(q("What is a baby hedgehog called?","តើកូនសត្វហេជហុកហៅថាអ្វី?",["A hoglet","A piglet","A kit","A pup"])),
-H(q("What is a baby pigeon called?","តើកូនព្រាបហៅថាអ្វី?",["A squab","A cygnet","An eyas","A poult"])),
-H(q("What is a male goose called?","តើក្ងានឈ្មោលហៅថាអ្វី?",["A gander","A drake","A cob","A tom"])),
-H(q("What is a male swan called?","តើហង្សឈ្មោលហៅថាអ្វី?",["A cob","A pen","A gander","A drake"])),
-H(q("What is a male turkey called?","តើមាន់បារាំងឈ្មោលហៅថាអ្វី?",["A tom","A cob","A buck","A boar"])),
-H(q("What is a female elephant called?","តើដំរីញីហៅថាអ្វី?",["A cow","A doe","A sow","A mare"])),
+H(q("What is a group of hyenas called?","តើហ្វូងឆ្កែព្រៃហៀណាជាភាសាអង់គ្លេសហៅថាអ្វី?",["A cackle","A crash","A tower","A bloat"])),
+H(q("What is a group of rhinoceroses called?","តើហ្វូងរមាសជាភាសាអង់គ្លេសហៅថាអ្វី?",["A crash","A cackle","A pride","A gaggle"])),
+H(q("What is a group of giraffes called?","តើហ្វូងហ្សីរ៉ាហ្វជាភាសាអង់គ្លេសហៅថាអ្វី?",["A tower","A crash","A parliament","A pod"])),
+H(q("What is a group of hippos called?","តើហ្វូងសេះទឹកជាភាសាអង់គ្លេសហៅថាអ្វី?",["A bloat","A tower","A murder","A business"])),
+H(q("What is a group of ferrets called?","តើហ្វូង ferret ជាភាសាអង់គ្លេសហៅថាអ្វី?",["A business","A bloat","A dazzle","A pride"])),
+H(q("What is a group of ravens called?","តើហ្វូងក្អែកធំ (Raven) ជាភាសាអង់គ្លេសហៅថាអ្វី?",["An unkindness","A parliament","A gaggle","A crash"])),
+H(q("What is a baby hare called?","តើកូនទន្សាយព្រៃ (Hare) ជាភាសាអង់គ្លេសហៅថាអ្វី?",["A leveret","A kit","A cygnet","A joey"])),
+H(q("What is a young eel called?","តើកូនអន្ទង់ជាភាសាអង់គ្លេសហៅថាអ្វី?",["An elver","A fry","A spat","A squab"])),
+H(q("What is a baby hedgehog called?","តើកូនសត្វហេជហុកជាភាសាអង់គ្លេសហៅថាអ្វី?",["A hoglet","A piglet","A kit","A pup"])),
+H(q("What is a baby pigeon called?","តើកូនព្រាបជាភាសាអង់គ្លេសហៅថាអ្វី?",["A squab","A cygnet","An eyas","A poult"])),
+H(q("What is a male goose called?","តើក្ងានឈ្មោលជាភាសាអង់គ្លេសហៅថាអ្វី?",["A gander","A drake","A cob","A tom"])),
+H(q("What is a male swan called?","តើហង្សឈ្មោលជាភាសាអង់គ្លេសហៅថាអ្វី?",["A cob","A pen","A gander","A drake"])),
+H(q("What is a male turkey called?","តើមាន់បារាំងឈ្មោលជាភាសាអង់គ្លេសហៅថាអ្វី?",["A tom","A cob","A buck","A boar"])),
+H(q("What is a female elephant called?","តើដំរីញីជាភាសាអង់គ្លេសហៅថាអ្វី?",["A cow","A doe","A sow","A mare"])),
 H(q("Which animal can live for around 400 years, the longest of any vertebrate?","តើសត្វណាអាចរស់បានប្រហែល ៤០០ ឆ្នាំ យូរជាងគេបំផុតក្នុងចំណោមសត្វឆ្អឹងខ្នង?",[A("Greenland shark","ត្រីឆ្លាមហ្គ្រីនឡង់"),A("Giant tortoise","អណ្តើកយក្ស"),A("Blue whale","ត្រីបាឡែនខៀវ"),A("Elephant","ដំរី")])),
-H(q("An animal that mainly eats fruit is called a…","សត្វដែលស៊ីផ្លែឈើជាចម្បងហៅថា…",["Frugivore","Herbivore","Insectivore","Carnivore"])),
+H(q("An animal that mainly eats fruit is called a…","សត្វដែលស៊ីផ្លែឈើជាចម្បងជាភាសាអង់គ្លេសហៅថា…",["Frugivore","Herbivore","Insectivore","Carnivore"])),
 H(q("The scientific study of birds is called…","ការសិក្សាវិទ្យាសាស្ត្រអំពីបក្សីហៅថា…",[A("Ornithology","បក្សីវិទ្យា"),A("Entomology","សត្វល្អិតវិទ្យា"),A("Ichthyology","មច្ឆវិទ្យា"),A("Herpetology","វិទ្យាសាស្ត្រសត្វល្មូន")])),
 H(q("The scientific study of insects is called…","ការសិក្សាវិទ្យាសាស្ត្រអំពីសត្វល្អិតហៅថា…",[A("Entomology","សត្វល្អិតវិទ្យា"),A("Ornithology","បក្សីវិទ្យា"),A("Mycology","ផ្សិតវិទ្យា"),A("Botany","រុក្ខសាស្ត្រ")])),
 H(q("What is Japan's national bird?","តើបក្សីជាតិរបស់ជប៉ុនជាអ្វី?",[A("Green pheasant","មាន់ទោបៃតង (Green pheasant)"),A("Red-crowned crane","ក្រៀលក្បាលក្រហម"),A("Peacock","ក្ងោក"),A("Bald eagle","ឥន្ទ្រីក្បាលស")])),
-H(q("What is Thailand's national bird?","តើបក្សីជាតិរបស់ថៃជាអ្វី?",[A("Siamese fireback","មាន់ព្រៃសៀម (Siamese fireback)"),A("Giant ibis","ត្រយ៉ងយក្ស"),A("Hornbill","ត្រសក់"),A("Peacock","ក្ងោក")])),
+H(q("What is Thailand's national bird?","តើបក្សីជាតិរបស់ថៃជាអ្វី?",[A("Siamese fireback","មាន់ព្រៃសៀម (Siamese fireback)"),A("Giant ibis","ត្រយ៉ងយក្ស"),A("Hornbill","បក្សី Hornbill"),A("Peacock","ក្ងោក")])),
 H(q("Which is the only marsupial that lives wild in the USA and Canada?","តើសត្វមានថង់តែមួយគត់ណារស់នៅព្រៃក្នុងសហរដ្ឋអាមេរិក និងកាណាដា?",[A("Virginia opossum","Opossum វឺជីនៀ"),A("Raccoon","រ៉ាគូន"),A("Beaver","ប៊ីវើ"),A("Skunk","ស្កាំង")])),
 H(q("Which huge bird of the Andes is one of the largest flying land birds?","តើបក្សីធំសម្បើមណានៃជួរភ្នំ Andes ជាបក្សីហើរនៅលើដីធំជាងគេមួយ?",[A("Andean condor","ត្មាត Andes"),A("Albatross","អាល់បាត្រូស"),A("Bald eagle","ឥន្ទ្រីក្បាលស"),A("Ostrich","សត្វអូទ្រុស")])),
 H(q("Which animal rolls in mud to cool down because it has very few working sweat glands?","តើសត្វណារមៀលក្នុងភក់ដើម្បីបន្ថយកម្តៅ ព្រោះវាមានក្រពេញញើសដំណើរការតិចណាស់?",[A("Pig","ជ្រូក"),A("Horse","សេះ"),A("Dog","ឆ្កែ"),A("Sheep","ចៀម")])),
@@ -3557,7 +3557,7 @@ H(q("Bats find food in the dark by making sounds and listening for echoes. This 
 H(q("What colour are flamingo chicks when they hatch?","តើកូនហ្វ្លាមីងហ្គោមានពណ៌អ្វីពេលញាស់?",[A("Grey or white","ប្រផេះ ឬស"),A("Bright pink","ផ្កាឈូកភ្លឺ"),A("Red","ក្រហម"),A("Black","ខ្មៅ")])),
 H(q("A rhino's horn is made of keratin, the same material as…","ស្នែងរមាសធ្វើពីកេរ៉ាទីន ដែលជាសារធាតុដូចគ្នានឹង…",[A("Human hair and nails","សក់ និងក្រចកមនុស្ស"),A("Bone","ឆ្អឹង"),A("Ivory","ភ្លុក"),A("Wood","ឈើ")])),
 H(q("Which venomous fish looks just like a rock on the sea floor?","តើត្រីមានពិសណាមើលទៅដូចថ្មលើបាតសមុទ្រ?",[A("Stonefish","ត្រីថ្ម"),A("Pufferfish","ត្រីប៉ោង"),A("Clownfish","ត្រីតុក្កតា"),A("Swordfish","ត្រីដាវ")])),
-H(q("Which floating sea creature, often mistaken for a jellyfish, has a gas-filled sail?","តើសត្វសមុទ្រអណ្តែតណា ដែលគេច្រើនច្រឡំថាជាចាហួយ មានក្តោងពេញដោយឧស្ម័ន?",[A("Portuguese man o' war","Portuguese man o' war"),A("Sea anemone","ផ្កាថ្មសមុទ្រ"),A("Sea cucumber","សមុទ្រត្រសក់"),A("Manta ray","ត្រីបបែលយក្ស")])),
+H(q("Which floating sea creature, often mistaken for a jellyfish, has a gas-filled sail?","តើសត្វសមុទ្រអណ្តែតណា ដែលគេច្រើនច្រឡំថាជាចាហួយ មានក្តោងពេញដោយឧស្ម័ន?",[A("Portuguese man o' war","Portuguese man o' war"),A("Sea anemone","ផ្កាថ្មសមុទ្រ"),A("Sea cucumber","ត្រសក់សមុទ្រ"),A("Manta ray","ត្រីបបែលយក្ស")])),
 H(q("Which Australian bird can copy sounds like chainsaws and camera shutters?","តើបក្សីអូស្ត្រាលីណាអាចធ្វើត្រាប់សំឡេងដូចម៉ាស៊ីនអារឈើ និងសំឡេងកាមេរ៉ា?",[A("Lyrebird","Lyrebird"),A("Kookaburra","Kookaburra"),A("Emu","អេមូ"),A("Cockatoo","សេកក្បាលស្លាប")])),
 H(q("What is a scientist who studies sea life called?","តើអ្នកវិទ្យាសាស្ត្រដែលសិក្សាជីវិតសមុទ្រហៅថាអ្វី?",[A("Marine biologist","អ្នកជីវវិទ្យាសមុទ្រ"),A("Geologist","អ្នកភូគព្ភវិទ្យា"),A("Astronomer","តារាវិទូ"),A("Botanist","អ្នករុក្ខសាស្ត្រ")])),
 H(q("About how long can an elephant live in the wild?","តើដំរីអាចរស់នៅក្នុងព្រៃបានប្រហែលប៉ុន្មានឆ្នាំ?",["60–70 years","10–15 years","25–30 years","150 years"])),
@@ -3566,7 +3566,7 @@ H(q("Which is the largest species of deer?","តើប្រភេទក្ត�
 H(q("Which is the world's smallest bear, found in Cambodia's forests?","តើខ្លាឃ្មុំណាតូចជាងគេលើពិភពលោក ដែលមាននៅក្នុងព្រៃកម្ពុជា?",[A("Sun bear","ខ្លាឃ្មុំតូច (Sun bear)"),A("Panda","ផេនដា"),A("Black bear","ខ្លាឃ្មុំខ្មៅ"),A("Sloth bear","ខ្លាឃ្មុំ Sloth")])),
 H(q("Which river is home to the famous pink river dolphin (boto)?","តើទន្លេណាជាជម្រករបស់ផ្សោតទន្លេពណ៌ផ្កាឈូក (boto) ដ៏ល្បី?",[A("The Amazon","ទន្លេអាម៉ាហ្សូន"),A("The Mekong","ទន្លេមេគង្គ"),A("The Nile","ទន្លេនីល"),A("The Thames","ទន្លេថេមស៍")])),
 H(q("Which fish can \"walk\" on mud and climb mangrove roots?","តើត្រីណាអាច \"ដើរ\" លើភក់ ហើយឡើងឫសកោងកាង?",[A("Mudskipper","ត្រីខ្សាន់ (Mudskipper)"),A("Catfish","ត្រីអណ្តែង"),A("Clownfish","ត្រីតុក្កតា"),A("Tuna","ត្រីធូណា")])),
-H(q("Which forest bird has a huge curved beak topped with a casque?","តើបក្សីព្រៃណាមានចំពុះកោងធំ ហើយមានមួកនៅលើ?",[A("Hornbill","ត្រសក់ (Hornbill)"),A("Toucan","Toucan"),A("Pelican","ទុង"),A("Kingfisher","ក្សត្របក្សី")])),
+H(q("Which forest bird has a huge curved beak topped with a casque?","តើបក្សីព្រៃណាមានចំពុះកោងធំ ហើយមានមួកនៅលើ?",[A("Hornbill","បក្សី Hornbill"),A("Toucan","Toucan"),A("Pelican","ទុង"),A("Kingfisher","ក្សត្របក្សី")])),
 H(q("Which is the heaviest spider in the world?","តើពីងពាងណាធ្ងន់ជាងគេលើពិភពលោក?",[A("Goliath birdeater","Goliath birdeater"),A("Black widow","ពីងពាងខ្មៅ"),A("Huntsman","Huntsman"),A("Wolf spider","ពីងពាងចចក")])),
 H(q("How many hearts does an earthworm have (pairs of heart-like arches)?","តើជន្លេនមានបេះដូងប៉ុន្មាន (គូនៃសរសៃប្រហាក់ប្រហែលបេះដូង)?",["5","1","3","8"]))
 ];
@@ -3680,7 +3680,7 @@ H(q("The Ottoman siege of which city failed in 1683, stopping their advance into
 MORE4.cambodia = (() => {
 const A = (en, km) => [en, km];
 const q = (en, km, a) => [en, km, a];
-const w = (en, km, a) => [`What does the Khmer word "${en}" mean?`, `តើពាក្យខ្មែរ "${km}" មានន័យថាអ្វី?`, a];
+const w = (en, km, a) => [`What does the Khmer word "${en}" mean?`, `តើពាក្យ "${km}" ជាភាសាអង់គ្លេសថាអ្វី?`, a.map(x => Array.isArray(x) ? [x[0], x[0]] : x)];
 return [
 w("lan","ឡាន",[A("Car","ឡាន"),A("Boat","ទូក"),A("Road","ផ្លូវ"),A("House","ផ្ទះ")]),
 w("kong","កង់",[A("Bicycle","កង់"),A("Car","ឡាន"),A("Plane","យន្តហោះ"),A("Horse","សេះ")]),

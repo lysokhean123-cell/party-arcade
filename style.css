@@ -115,3 +115,26 @@ input.code{text-transform:uppercase;letter-spacing:8px;font-size:28px;text-align
 .tally{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
 .tally li{display:flex;justify-content:space-between;padding:6px 10px;border-radius:10px;background:#160d08}
 .tally li.is-imp{outline:2px solid var(--red)}
+/* Two Truths and a Lie */
+.booth.live.tt{background:linear-gradient(160deg,#7ee0a8,#2f9a62);color:#10301f;border-color:#a8f0c6;box-shadow:0 8px 0 #17643d}
+.booth.live.tt:active{box-shadow:0 4px 0 #17643d}
+.tt-screen{display:flex;flex-direction:column;gap:14px}
+.tt-box{display:flex;flex-direction:column;gap:6px}
+.tt-lab{display:flex;align-items:center;justify-content:space-between;gap:8px}
+textarea{font:inherit;font-size:18px;line-height:1.35;width:100%;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#160d08;color:var(--ink);resize:none;min-height:72px}
+textarea:focus{outline:3px solid var(--sun);outline-offset:2px}
+.tt-box.lie textarea{border-color:#8e211b}
+.tt-tag{display:inline-block;border-radius:999px;padding:1px 10px;font-size:14px;font-weight:700;background:var(--grn);color:#fff}
+.tt-tag.lie{background:var(--red)}
+.tt-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tt-list li{padding:10px 12px;border-radius:12px;background:#160d08;border:2px solid var(--line);overflow-wrap:anywhere}
+.tt-list li.lie{border-color:var(--red)}
+.tt-list.big li{font-size:20px;line-height:1.3}
+.tt-list.big b{color:var(--sun);margin-inline-end:6px}
+.tt-opts{display:flex;flex-direction:column;gap:10px}
+.tt-opts .vbtn{font-size:19px;line-height:1.3;min-height:72px}
+.vbtn i.num{width:32px;height:32px;font-size:17px;background:var(--sun)}
+.tt-who{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tt-who .chip{font-size:13px}
+.tt-ans h2{display:flex;align-items:center;gap:8px}
+.tt-ans h2 i,.turn b i{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;font-style:normal;font-weight:800;color:#2b1408;font-size:14px;vertical-align:middle}

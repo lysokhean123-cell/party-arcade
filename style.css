@@ -138,3 +138,26 @@ textarea:focus{outline:3px solid var(--sun);outline-offset:2px}
 .tt-who .chip{font-size:13px}
 .tt-ans h2{display:flex;align-items:center;gap:8px}
 .tt-ans h2 i,.turn b i{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;font-style:normal;font-weight:800;color:#2b1408;font-size:14px;vertical-align:middle}
+/* Would You Rather */
+.booth.live.wyr{background:linear-gradient(160deg,#ff8a7a,#d0362d);color:#fff;border-color:#ffb3a8;box-shadow:0 8px 0 #7a1a14}
+.booth.live.wyr:active{box-shadow:0 4px 0 #7a1a14}
+.wyr-screen{display:flex;flex-direction:column;gap:14px}
+.wyr-title{margin:0;text-align:center}
+.wyr-opts{display:flex;flex-direction:column;gap:8px}
+.wyr-or{align-self:center;font-weight:800;color:var(--sun);font-size:18px;text-transform:uppercase}
+.wyr-opt{font:inherit;font-weight:700;font-size:clamp(20px,5.5vw,26px);line-height:1.25;min-height:110px;padding:16px;border-radius:var(--r);border:0;color:#fff;cursor:pointer;text-align:center;overflow-wrap:anywhere}
+.wyr-opt.w0,.wyr-side.w0 .wyr-fill{background:var(--red)}.wyr-opt.w0{box-shadow:0 6px 0 #8e211b}
+.wyr-opt.w1,.wyr-side.w1 .wyr-fill{background:var(--blue)}.wyr-opt.w1{box-shadow:0 6px 0 #164a8c}
+.wyr-opt:active:not([disabled]){transform:translateY(3px)}
+.wyr-opt[disabled]{cursor:default}
+.wyr-opt.picked{outline:4px solid var(--sun);outline-offset:3px}
+.wyr-opt.dim{opacity:.35}
+.wyr-res{display:flex;flex-direction:column;gap:10px}
+.wyr-side{position:relative;overflow:hidden;border-radius:var(--r);background:var(--panel);border:2px solid var(--line);padding:12px 14px}
+.wyr-side.win{border-color:var(--sun)}
+.wyr-fill{position:absolute;inset:0 auto 0 0;opacity:.45;transition:width .6s ease-out}
+.wyr-row,.wyr-side .tt-who{position:relative}
+.wyr-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wyr-txt{font-size:19px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.wyr-pct{font-size:28px;color:var(--sun);flex:none}
+@media (prefers-reduced-motion:reduce){.wyr-fill{transition:none}}

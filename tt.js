@@ -285,7 +285,8 @@ export function makeTT(c) {
   // Count the votes for the player in the spotlight. Online shows the answer; Gathering moves straight on.
   function scoreTurn() {
     const r = R(), spot = r.tturn, sh = shown(spot), upd = {};
-    if (sh && r.players?.[spot]) {
+    if (!r.players?.[spot]) return write(advance());   // the player in the spotlight left: skip their turn
+    if (sh) {
       const gain = {};
       Object.entries(r.tvotes?.[r.rd]?.[spot] || {}).forEach(([id, k]) => {
         if (!r.players?.[id] || id === spot) return;

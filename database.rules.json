@@ -62,6 +62,14 @@
             }
           }
         },
+        "wvotes": {
+          "$wi": {
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('rooms').child($code).child('status').val() === 'w_q' && root.child('rooms').child($code).child('players').child($uid).exists()",
+              ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1)"
+            }
+          }
+        },
         "guess": {
           "$ri": {
             ".write": "auth != null && !data.exists() && root.child('rooms').child($code).child('imp').val() === auth.uid && root.child('rooms').child($code).child('status').val() === 'i_guess'",

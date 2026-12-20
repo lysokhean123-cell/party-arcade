@@ -275,12 +275,22 @@ export function makeWYR(c) {
     write(upd);
   }
 
+  // The friend in the spotlight left: skip to the next question with the next friend.
+  function skipSpot() {
+    const r = R(); if (r.status !== "w_q" || r.players?.[r.wspot]) return;
+    if (r.wi + 1 >= r.wqs.length) return write({ status: "end" });
+    const order = [...(r.worder || [])];
+    Object.keys(r.players || {}).forEach(id => { if (!order.includes(id)) order.push(id); });
+    write({ wi: r.wi + 1, phaseAt: serverTimestamp(), worder: order, wspot: spotFor(order, order.indexOf(r.wspot) + 1) });
+  }
+
   // The host's phone runs the clock.
   function duties() {
     clearTimeout(timer);
     const r = R();
     if (!c.isHost() || !r || !/^w_/.test(r.status)) return;
     if (r.status === "w_q") {
+      if (mode() === "spot" && !r.players?.[r.wspot]) return once(`sk${r.wi}`, skipSpot);
       const v = votes();
       const live = Object.entries(r.players || {}).filter(([, p]) => p.on !== false).map(([id]) => id);
       if (live.length && live.every(id => v[id] != null)) return once(`sc${r.wi}`, score);

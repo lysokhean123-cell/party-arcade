@@ -16,11 +16,14 @@
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="17" rx="8" fill="#ffc23d"/><rect x="3" y="9" width="26" height="6" rx="3" fill="#ffd97a"/><circle cx="11" cy="18" r="3" fill="#2b1408"/><circle cx="22" cy="16.5" r="1.8" fill="#e8433a"/><circle cx="24.5" cy="19.5" r="1.8" fill="#2f7de1"/></svg>
       <span data-t="arcade"></span>
     </button>
+    <button class="leavebtn" id="leaveplay" type="button" hidden data-t="leaveBtn"></button>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="en">EN</button><button type="button" data-lang="km">ខ្មែរ</button>
     </div>
   </header>
   <main id="view" aria-live="polite"></main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog class="dlg" id="lvdlg" aria-labelledby="lvq"></dialog>
   <p class="foot" data-t="foot"></p>
 </div>
 <script src="questions.js"></script>

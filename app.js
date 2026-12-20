@@ -14,8 +14,8 @@ const REVEAL = 8000;      // ms on the answer screen before the next question
 const MAX = 8;            // players per room
 
 const T = {
-  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"Easy and hard questions mixed · hard ones score double · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", hard:"Hard · 2× points", howMany:"Number of questions", sec:"s" },
-  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"សំណួរងាយ និងពិបាកលាយគ្នា · សំណួរពិបាកបានពិន្ទុ២ដង · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", hard:"ពិបាក · ពិន្ទុ ២ដង", howMany:"ចំនួនសំណួរ", sec:" វិនាទី" }
+  en: { arcade:"Party Arcade", foot:"Made for game night. Everyone plays on their own phone.", pick:"Pick a game", trivia:"Trivia", triviaSub:"Easy and hard questions mixed · hard ones score double · faster answers score more", soon:"Coming soon", moreGames:"Game", yourName:"Your name", host:"Host a room", join:"Join", code:"Room code", orJoin:"Or join a friend's room", needName:"Type your name first", needCode:"Type the 4-letter room code", noRoom:"No room with that code", full:"This room is full (8 players)", kickedMsg:"You were removed from this room.", closed:"This room was closed.", back:"Back to arcade", tellCode:"Friends join with this code", players:"Players", category:"Category", start:"Start game", best:"Best with 2 to 8 players", waitHost:"Waiting for the host to pick a category and start…", you:"you", kick:"Kick", q:"Question", locked:"Answer locked in. Waiting for the others…", correct:"Correct!", wrong:"Not this time", late:"Time's up", next:"Next question", results:"See final scores", final:"Final scores", again:"Play again", leave:"Leave room", closeRoom:"Close room", answer:"Answer", board:"Leaderboard", nextIn:"Next in", hostTag:"host", connecting:"Connecting…", setup:"The game isn't connected yet. Add your Firebase settings to config.js.", wins:"wins!", pts:"pts", away:"away", netErr:"Couldn't reach the game server. Check your connection and try again.", waitNext:"Waiting for the host…", shut:"New rooms are paused right now. Try again later.", timeQ:"Time per question", hard:"Hard · 2× points", howMany:"Number of questions", sec:"s", leaveBtn:"Leave", leaveQ:"Leave this game?", leaveSub:"The game goes on without you, and you drop off the scoreboard.", leaveSubHost:"The game goes on without you. {name} becomes the host and their phone runs the game.", stay:"Stay", leaveYes:"Leave game", nowHost:"You're the host now. Keep this page open so the game keeps going.", fewLeft:"Not enough players left, so the game ended." },
+  km: { arcade:"ហ្គេមជុំគ្នា", foot:"សម្រាប់រាត្រីលេងហ្គេម។ ម្នាក់ៗលេងលើទូរស័ព្ទរៀងៗខ្លួន។", pick:"ជ្រើសរើសហ្គេម", trivia:"សំណួរចំណេះដឹង", triviaSub:"សំណួរងាយ និងពិបាកលាយគ្នា · សំណួរពិបាកបានពិន្ទុ២ដង · ឆ្លើយលឿនបានពិន្ទុច្រើន", soon:"ឆាប់ៗនេះ", moreGames:"ហ្គេមទី", yourName:"ឈ្មោះរបស់អ្នក", host:"បង្កើតបន្ទប់", join:"ចូលលេង", code:"លេខកូដបន្ទប់", orJoin:"ឬចូលបន្ទប់របស់មិត្តភក្តិ", needName:"សូមវាយឈ្មោះរបស់អ្នកជាមុនសិន", needCode:"សូមវាយលេខកូដបន្ទប់ ៤តួ", noRoom:"រកមិនឃើញបន្ទប់នេះទេ", full:"បន្ទប់ពេញហើយ (៨នាក់)", kickedMsg:"អ្នកត្រូវបានដកចេញពីបន្ទប់នេះ។", closed:"បន្ទប់នេះត្រូវបានបិទ។", back:"ត្រឡប់ទៅទំព័រដើម", tellCode:"មិត្តភក្តិចូលលេងដោយប្រើលេខកូដនេះ", players:"អ្នកលេង", category:"ប្រភេទសំណួរ", start:"ចាប់ផ្តើមហ្គេម", best:"ល្អបំផុតសម្រាប់អ្នកលេង ២ ដល់ ៨នាក់", waitHost:"កំពុងរង់ចាំម្ចាស់បន្ទប់ជ្រើសប្រភេទ និងចាប់ផ្តើម…", you:"អ្នក", kick:"ដកចេញ", q:"សំណួរ", locked:"បានឆ្លើយរួចហើយ។ កំពុងរង់ចាំអ្នកផ្សេង…", correct:"ត្រឹមត្រូវ!", wrong:"មិនត្រូវទេ", late:"អស់ម៉ោង", next:"សំណួរបន្ទាប់", results:"មើលពិន្ទុចុងក្រោយ", final:"ពិន្ទុចុងក្រោយ", again:"លេងម្តងទៀត", leave:"ចាកចេញពីបន្ទប់", closeRoom:"បិទបន្ទប់", answer:"ចម្លើយ", board:"តារាងពិន្ទុ", nextIn:"បន្ទាប់ក្នុង", hostTag:"ម្ចាស់", connecting:"កំពុងភ្ជាប់…", setup:"ហ្គេមមិនទាន់ភ្ជាប់នៅឡើយ។ សូមបញ្ចូលការកំណត់ Firebase ក្នុង config.js។", wins:"ឈ្នះ!", pts:"ពិន្ទុ", away:"អវត្តមាន", netErr:"មិនអាចភ្ជាប់ទៅម៉ាស៊ីនហ្គេមបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្តងទៀត។", waitNext:"កំពុងរង់ចាំម្ចាស់បន្ទប់…", shut:"ការបង្កើតបន្ទប់ថ្មីត្រូវបានផ្អាកបណ្តោះអាសន្ន។ សូមសាកម្តងទៀតពេលក្រោយ។", timeQ:"រយៈពេលសម្រាប់សំណួរនីមួយៗ", hard:"ពិបាក · ពិន្ទុ ២ដង", howMany:"ចំនួនសំណួរ", sec:" វិនាទី", leaveBtn:"ចាកចេញ", leaveQ:"ចាកចេញពីហ្គេមនេះមែនទេ?", leaveSub:"ហ្គេមនឹងបន្តដោយគ្មានអ្នក ហើយឈ្មោះអ្នកនឹងត្រូវដកចេញពីតារាងពិន្ទុ។", leaveSubHost:"ហ្គេមនឹងបន្តដោយគ្មានអ្នក។ {name} នឹងក្លាយជាម្ចាស់បន្ទប់ ហើយទូរស័ព្ទរបស់គេនឹងគ្រប់គ្រងហ្គេម។", stay:"នៅបន្ត", leaveYes:"ចាកចេញពីហ្គេម", nowHost:"ឥឡូវអ្នកជាម្ចាស់បន្ទប់ហើយ។ សូមបើកទំព័រនេះទុក ដើម្បីឲ្យហ្គេមបន្ត។", fewLeft:"អ្នកលេងនៅសល់មិនគ្រប់ ដូច្នេះហ្គេមបានបញ្ចប់។" }
 };
 
 Object.assign(T.en, IMP_T.en, TT_T.en, WYR_T.en); Object.assign(T.km, IMP_T.km, TT_T.km, WYR_T.km);
@@ -41,7 +41,7 @@ const store = { get(k){ try { return localStorage.getItem(k); } catch { return n
 
 let lang = store.get("lang") === "km" ? "km" : "en";
 let uid = null, offset = 0, code = null, room = null, unsub = null, screen = "hub", err = "";
-let hostTimer = null, tick = null, busyKey = "", game = "trivia";
+let hostTimer = null, tick = null, busyKey = "", game = "trivia", lastCount = 0, lastHost = null, toastT = null;
 const t = k => T[lang][k] ?? T.en[k];
 const now = () => Date.now() + offset;
 const pick = (pair) => Array.isArray(pair) ? (lang === "km" ? pair[1] : pair[0]) : pair;
@@ -60,8 +60,14 @@ document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click"
 document.getElementById("home").addEventListener("click", () => { if (!code) { screen = "hub"; render(); } });
 
 // ---------- screens ----------
+const $leave = document.getElementById("leaveplay"), $dlg = document.getElementById("lvdlg"), $toast = document.getElementById("toast");
+const inPlay = () => screen === "room" && !!room && !["lobby", "end"].includes(room.status);
+
 function render() {
   applyLang();
+  $leave.hidden = !inPlay();
+  document.body.classList.toggle("inplay", inPlay());
+  if (!inPlay() && $dlg.open) $dlg.close();
   if (screen !== "room") delete $view.dataset.sig;
   if (!configured) { $view.innerHTML = `<div class="card"><p>${esc(t("setup"))}</p></div>`; return; }
   if (screen === "hub") return renderHub();
@@ -258,6 +264,7 @@ function renderEnd() {
   const r = ranked(), top = r.slice(0, 3);
   const heights = [100, 70, 50], order = [1, 0, 2], cols = ["#d9c3a8", "#ffc23d", "#d49a5a"];
   $view.innerHTML = `
+    ${room.short ? `<div class="banner wait">${esc(t("fewLeft"))}</div>` : ""}
     <h1 class="pop">${r[0] ? `${esc(r[0].name)} ${esc(t("wins"))}` : esc(t("final"))}</h1>
     <div class="podium" aria-hidden="true">${order.filter(i => top[i]).map(i => `
       <div class="pod"><span class="who">${esc(top[i].name)}</span><span class="dim">${top[i].score}</span>
@@ -322,7 +329,7 @@ async function joinRoom(c, name) {
 }
 
 function enter(c) {
-  code = c; store.set("room", c); screen = "room"; room = null; err = ""; render();
+  code = c; store.set("room", c); screen = "room"; room = null; err = ""; lastCount = 0; lastHost = null; render();
   const pRef = ref(db, `rooms/${c}/players/${uid}/on`);
   onDisconnect(pRef).set(false).catch(() => {});
   unsub?.();
@@ -331,6 +338,8 @@ function enter(c) {
     if (!room) return exitRoom("closed");
     if (room.kicked?.[uid] || !room.players?.[uid]) return exitRoom("kicked");
     if (room.players[uid].on === false) set(pRef, true).catch(() => {});
+    if (lastHost && lastHost !== uid && room.host === uid && inPlay()) toast(t("nowHost"));
+    lastHost = room.host;
     Imp.sync();
     hostDuties();
     render();
@@ -345,8 +354,50 @@ function exitRoom(why) {
 
 async function leaveRoom() {
   const c = code;
+  unsub?.(); unsub = null;
   try { if (isHost()) { if (room?.game === "impostor") await Imp.clearInk(c); await remove(ref(db, `rooms/${c}`)); } else await remove(ref(db, `rooms/${c}/players/${uid}`)); } catch (e) { console.error(e); }
   exitRoom("hub");
+}
+
+// Leave in the middle of a game. The game goes on without this player; a leaving host hands the room to the next player.
+async function leaveGame() {
+  const c = code, r = room; if (!c || !r) return;
+  const others = Object.entries(r.players || {}).filter(([id]) => id !== uid);
+  unsub?.(); unsub = null;
+  try {
+    await onDisconnect(ref(db, `rooms/${c}/players/${uid}/on`)).cancel();
+    if (r.host !== uid) await remove(ref(db, `rooms/${c}/players/${uid}`));
+    else if (!others.length) { if (r.game === "impostor") await Imp.clearInk(c); await remove(ref(db, `rooms/${c}`)); }
+    else {
+      const upd = { host: nextHost(r), [`players/${uid}`]: null, [`scores/${uid}`]: null };
+      if (others.length < 2) Object.assign(upd, { status: "end", short: true });
+      await update(ref(db, `rooms/${c}`), upd);
+    }
+  } catch (e) { console.error(e); }
+  exitRoom("hub");
+}
+// The next host: the first other player who is still connected.
+function nextHost(r) {
+  const others = Object.entries(r.players || {}).filter(([id]) => id !== uid);
+  return (others.find(([, p]) => p.on !== false) || others[0])[0];
+}
+
+function askLeave() {
+  if (!inPlay()) return;
+  const sub = isHost() && Object.keys(room.players || {}).length > 1
+    ? t("leaveSubHost").replace("{name}", room.players[nextHost(room)]?.name || "?") : t("leaveSub");
+  $dlg.innerHTML = `<h2 id="lvq">${esc(t("leaveQ"))}</h2><p class="dim">${esc(sub)}</p>
+    <div class="dlg-btns"><button class="btn ghost" id="lvno" type="button">${esc(t("stay"))}</button><button class="btn danger" id="lvyes" type="button">${esc(t("leaveYes"))}</button></div>`;
+  document.getElementById("lvno").onclick = () => $dlg.close();
+  document.getElementById("lvyes").onclick = () => { $dlg.close(); leaveGame(); };
+  $dlg.showModal();
+}
+$leave.addEventListener("click", askLeave);
+$dlg.addEventListener("click", e => { if (e.target === $dlg) $dlg.close(); });   // tap outside to stay
+
+function toast(msg) {
+  $toast.textContent = msg; $toast.hidden = false;
+  clearTimeout(toastT); toastT = setTimeout(() => $toast.hidden = true, 6000);
 }
 
 function kick(id) {
@@ -397,13 +448,17 @@ function nextQuestion() {
 
 function playAgain() {
   if (room.game === "impostor") Imp.clearInk(code);
-  update(ref(db, `rooms/${code}`), { status: "lobby", qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null, ...IMP_RESET, ...TT_RESET, ...WYR_RESET }).catch(netFail);
+  update(ref(db, `rooms/${code}`), { status: "lobby", short: null, qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null, ...IMP_RESET, ...TT_RESET, ...WYR_RESET }).catch(netFail);
 }
 
 // The host's phone runs the clock: reveal when everyone answered or time runs out, then move on.
 function hostDuties() {
   clearTimeout(hostTimer);
+  const count = Object.keys(room.players || {}).length, dropped = count < 2 && lastCount >= 2;
+  lastCount = count;
   if (!isHost()) return;
+  // Someone left and fewer than 2 players are still here: end the game and show the scores.
+  if (dropped && !["lobby", "end"].includes(room.status)) return update(ref(db, `rooms/${code}`), { status: "end", short: true }).catch(netFail);
   if (room.game === "impostor") return Imp.duties();
   if (room.game === "tt") return TT.duties();
   if (room.game === "wyr") return WYR.duties();

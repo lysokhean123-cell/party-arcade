@@ -4,6 +4,7 @@ import { ref, get, set, update, remove, onValue, serverTimestamp, onDisconnect }
 import { makeImpostor, T as IMP_T, RESET as IMP_RESET } from "./impostor.js";
 import { makeTT, T as TT_T, RESET as TT_RESET } from "./tt.js";
 import { makeWYR, T as WYR_T, RESET as WYR_RESET } from "./wyr.js";
+import { makeSame, T as SAME_T, RESET as SAME_RESET } from "./same.js";
 
 const COUNTS = [5, 10, 15, 20];    // questions per round the host can pick
 const TIMES = [15, 30, 45, 60];    // seconds per question the host can pick
@@ -19,6 +20,7 @@ const T = {
 };
 
 Object.assign(T.en, IMP_T.en, TT_T.en, WYR_T.en); Object.assign(T.km, IMP_T.km, TT_T.km, WYR_T.km);
+Object.assign(T.en, SAME_T.en); Object.assign(T.km, SAME_T.km);
 
 const ICON = {
   general:'<circle cx="12" cy="12" r="9" fill="#ffc23d"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14" stroke="#2b1408" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="12" cy="17" r="1.2" fill="#2b1408"/>',
@@ -115,18 +117,27 @@ function renderHub() {
         </svg>
         <b>${esc(t("wyr"))}</b><small>${esc(t("wyrSub"))}</small>
       </button>
-      ${[5,6].map(n => `<div class="booth soon" aria-disabled="true"><span class="tag">${esc(t("soon"))}</span><b>${esc(t("moreGames"))} ${n}</b></div>`).join("")}
+      <button class="booth live same" id="go-same" type="button">
+        <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+          <rect x="4" y="10" width="52" height="30" rx="10" fill="#fff6e8"/><path d="M18 40l-4 10 12-10z" fill="#fff6e8"/><rect x="14" y="21" width="32" height="8" rx="4" fill="#7a4fd6"/>
+          <rect x="64" y="10" width="52" height="30" rx="10" fill="#fff6e8"/><path d="M102 40l4 10-12-10z" fill="#fff6e8"/><rect x="74" y="21" width="32" height="8" rx="4" fill="#7a4fd6"/>
+          <circle cx="60" cy="68" r="16" fill="#ffc23d"/><path d="M52 68l6 6 11-12" stroke="#2b1408" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <b>${esc(t("same"))}</b><small>${esc(t("sameSub"))}</small>
+      </button>
+      ${[5].map(n => `<div class="booth soon" aria-disabled="true"><span class="tag">${esc(t("soon"))}</span><b>${esc(t("moreGames"))} ${n}</b></div>`).join("")}
     </div>`;
   document.getElementById("go-trivia").onclick = () => { game = "trivia"; screen = "start"; err = ""; render(); };
   document.getElementById("go-imp").onclick = () => { game = "impostor"; screen = "start"; err = ""; render(); };
   document.getElementById("go-tt").onclick = () => { game = "tt"; screen = "start"; err = ""; render(); };
   document.getElementById("go-wyr").onclick = () => { game = "wyr"; screen = "start"; err = ""; render(); };
+  document.getElementById("go-same").onclick = () => { game = "same"; screen = "start"; err = ""; render(); };
 }
 
 function renderStart() {
   const name = store.get("name") || "";
   $view.innerHTML = `
-    <h1>${esc(t(game === "impostor" ? "imp" : game === "tt" ? "tt" : game === "wyr" ? "wyr" : "trivia"))}</h1>
+    <h1>${esc(t(game === "impostor" ? "imp" : game === "tt" ? "tt" : game === "wyr" ? "wyr" : game === "same" ? "same" : "trivia"))}</h1>
     <form class="card" id="f-host">
       <label for="nm">${esc(t("yourName"))}</label>
       <input id="nm" maxlength="16" autocomplete="nickname" value="${esc(name)}">
@@ -171,9 +182,11 @@ function renderRoom() {
   if (room.game === "impostor" && /^i_/.test(st)) return Imp.render($view);
   if (room.game === "tt" && /^t_/.test(st)) return TT.render($view);
   if (room.game === "wyr" && /^w_/.test(st)) return WYR.render($view);
+  if (room.game === "same" && /^s_/.test(st)) return Same.render($view);
   delete $view.dataset.sig;
   if (room.game === "tt" && st === "lobby") return TT.renderLobby($view);
   if (room.game === "wyr" && st === "lobby") return WYR.renderLobby($view);
+  if (room.game === "same" && st === "lobby") return Same.renderLobby($view);
   if (room.game === "impostor" && st === "lobby") return Imp.renderLobby($view);
   if (st === "lobby") return renderLobby();
   if (st === "question") return renderQuestion();
@@ -309,6 +322,7 @@ async function hostRoom(name) {
     const base = game === "impostor" ? { game: "impostor", mode: "draw", icat: "food", hint: "cat", wn: 5, ts: 15 }
       : game === "tt" ? { game: "tt", tmode: "online", rounds: 1 }
       : game === "wyr" ? { game: "wyr", wmode: "major", wcat: "mixed", wq: 10 }
+      : game === "same" ? { game: "same", sq: 10 }
       : { game: "trivia", cat: "general", n: 15, secs: 15 };
     await set(ref(db, `rooms/${c}`), { host: uid, status: "lobby", ...base, created: serverTimestamp() });
     await set(ref(db, `rooms/${c}/players/${uid}`), { name, lang, on: true });
@@ -347,7 +361,7 @@ function enter(c) {
 }
 
 function exitRoom(why) {
-  unsub?.(); unsub = null; clearTimeout(hostTimer); cancelAnimationFrame(tick); Imp.exit(); TT.exit(); WYR.exit();
+  unsub?.(); unsub = null; clearTimeout(hostTimer); cancelAnimationFrame(tick); Imp.exit(); TT.exit(); WYR.exit(); Same.exit();
   if (code && uid) onDisconnect(ref(db, `rooms/${code}/players/${uid}/on`)).cancel().catch(() => {});
   code = null; room = null; store.set("room", null); screen = why; render();
 }
@@ -448,7 +462,7 @@ function nextQuestion() {
 
 function playAgain() {
   if (room.game === "impostor") Imp.clearInk(code);
-  update(ref(db, `rooms/${code}`), { status: "lobby", short: null, qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null, ...IMP_RESET, ...TT_RESET, ...WYR_RESET }).catch(netFail);
+  update(ref(db, `rooms/${code}`), { status: "lobby", short: null, qs: null, qi: null, answers: null, scores: null, qStart: null, revealAt: null, ...IMP_RESET, ...TT_RESET, ...WYR_RESET, ...SAME_RESET }).catch(netFail);
 }
 
 // The host's phone runs the clock: reveal when everyone answered or time runs out, then move on.
@@ -462,6 +476,7 @@ function hostDuties() {
   if (room.game === "impostor") return Imp.duties();
   if (room.game === "tt") return TT.duties();
   if (room.game === "wyr") return WYR.duties();
+  if (room.game === "same") return Same.duties();
   if (room.status === "question") {
     const ids = Object.entries(room.players || {}).filter(([, p]) => p.on !== false).map(([id]) => id);
     const ans = room.answers?.[room.qi] || {};
@@ -484,6 +499,11 @@ const TT = makeTT({
 });
 
 const WYR = makeWYR({
+  get room() { return room; }, get code() { return code; }, get uid() { return uid; }, get lang() { return lang; },
+  now, t, esc, isHost, playerRows, ranked, bindKicks, leaveRoom, netFail, shuffle, avColor
+});
+
+const Same = makeSame({
   get room() { return room; }, get code() { return code; }, get uid() { return uid; }, get lang() { return lang; },
   now, t, esc, isHost, playerRows, ranked, bindKicks, leaveRoom, netFail, shuffle, avColor
 });

@@ -70,6 +70,14 @@
             }
           }
         },
+        "sans": {
+          "$si": {
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('rooms').child($code).child('status').val() === 's_ans' && root.child('rooms').child($code).child('players').child($uid).exists()",
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
+            }
+          }
+        },
         "guess": {
           "$ri": {
             ".write": "auth != null && !data.exists() && root.child('rooms').child($code).child('imp').val() === auth.uid && root.child('rooms').child($code).child('status').val() === 'i_guess'",
